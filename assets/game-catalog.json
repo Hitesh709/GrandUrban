@@ -203,41 +203,41 @@
     "id": 26,
     "title": "Moon Boots",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/moon-boots.html",
+    "description": "Bounce through low-gravity moon terrain, gather star crystals and avoid craters."
   },
   {
     "id": 27,
     "title": "Tiny Titan",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/tiny-titan.html",
+    "description": "A tiny hero grows stronger by collecting power orbs and defeating roaming foes."
   },
   {
     "id": 28,
     "title": "Castle Quest",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/castle-quest.html",
+    "description": "Explore castle platforms, dodge guards, gather keys and reach the treasure gate."
   },
   {
     "id": 29,
     "title": "Sky Temple",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/sky-temple.html",
+    "description": "Leap across floating temple ruins, collect relics and avoid moving sentries."
   },
   {
     "id": 30,
     "title": "Candy Canyon",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/candy-canyon.html",
+    "description": "Jump across candy bridges, collect sweets and avoid bouncing gummy obstacles."
   },
   {
     "id": 31,

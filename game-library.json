@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 40,
-  "uniquePlayableGames": 40,
-  "notice": "40 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 45,
+  "uniquePlayableGames": 45,
+  "notice": "45 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -405,6 +405,56 @@
       "thumbnail": "🌬️",
       "status": "playable",
       "controls": "Click/tap pads to build or upgrade; R restarts"
+    },
+    {
+      "id": "pixel-pizza-panic",
+      "title": "Pixel Pizza Panic",
+      "genre": "Kitchen Time Management",
+      "description": "Run a tiny pixel pizzeria, assemble customer orders from toppings, and serve them before patience runs out while juggling a growing queue.",
+      "entry": "games/pixel-pizza-panic/index.html",
+      "thumbnail": "🍕",
+      "status": "playable",
+      "controls": "Click/tap ingredients and orders; R restarts"
+    },
+    {
+      "id": "crystal-cavern",
+      "title": "Crystal Cavern",
+      "genre": "Mining / Maze Adventure",
+      "description": "Explore a winding cavern, gather ten rare crystals, find the exit key, and escape crawling cave creatures before your lantern fades.",
+      "entry": "games/crystal-cavern/index.html",
+      "thumbnail": "💎",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; collect crystals and key; R restarts"
+    },
+    {
+      "id": "pocket-parachute",
+      "title": "Pocket Parachute",
+      "genre": "Skyfall Arcade / Precision",
+      "description": "Steer a falling skydiver through wind gusts, thread rings for points, avoid storm balloons, and land safely on a tiny platform.",
+      "entry": "games/pocket-parachute/index.html",
+      "thumbnail": "🪂",
+      "status": "playable",
+      "controls": "Arrow keys/A-D steer; Space deploys parachute; R restarts"
+    },
+    {
+      "id": "meadow-mender",
+      "title": "Meadow Mender",
+      "genre": "Garden Restoration / Collection",
+      "description": "Restore a wilted meadow by collecting water drops and planting seeds in dry patches while avoiding hungry beetles and managing your watering can.",
+      "entry": "games/meadow-mender/index.html",
+      "thumbnail": "🌼",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; Space plants/waters; R restarts"
+    },
+    {
+      "id": "magical-mailroom",
+      "title": "Magical Mailroom",
+      "genre": "Sorting / Reflex Puzzle",
+      "description": "Sort enchanted letters into matching color portals as they arrive faster and faster; wrong deliveries cost hearts, while streaks earn bonus time.",
+      "entry": "games/magical-mailroom/index.html",
+      "thumbnail": "✉️",
+      "status": "playable",
+      "controls": "Arrow keys select chute; Space sends letter; R restarts"
     }
   ]
 }

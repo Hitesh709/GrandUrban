@@ -467,3 +467,9 @@ Changes are committed to `main`. Static CI is the next gate; these mechanics hav
 
 ### Phase 2 ongoing priorities
 Continue the same pattern across remaining low-rated games: replace score-only loops with the promised core mechanic, make levels/objectives and failure/victory states explicit, fix lifecycle/input defects, then run CI and browser/mobile QA. Track each game separately and avoid treating a commit as proof of quality.
+
+
+### Phase 2 follow-up — Paddle Panic and Gem Pop
+- **Paddle Panic** (`3f698394e0b46c433aefedabed1c1424b5b20838`): replaced score-farming action with paddle movement; added a populated 33-brick field, collision/destruction scoring, level-clear reset with increased ball speed, and documented controls/objectives. CI run 51824582089 was queued at documentation time.
+- **Gem Pop** (`cf692a937fd72149943bd77406bd44dfa8d7c929`): corrected the misleading match-3 instructions/title to describe its actual falling-gem basket catcher, updated controls and scoring/life rules, and changed item updates to reverse-index iteration to avoid skipped collisions when removing multiple drops. Workflow status still needs confirmation.
+- Browser/mobile gameplay testing remains outstanding; source edits and CI checks are not equivalent to full playtesting.

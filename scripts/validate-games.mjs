@@ -43,3 +43,12 @@ if (!launcher.includes("progress.js") || !launcher.includes("GrandUrbanProgress"
   throw new Error("Game launcher does not load player progression API");
 }
 console.log(`GrandUrban validation passed: ${ids.size} unique IDs, ${playable.length} playable entries, all files and progress API present.`);
+
+const signalSprint = fs.readFileSync("games/signal-sprint/index.html", "utf8");
+if (!signalSprint.includes("submitScore('signal-sprint',score)") || !signalSprint.includes("signal-sprint-combo-10")) {
+  throw new Error("Signal Sprint score or combo achievement integration missing");
+}
+const gridlock = fs.readFileSync("games/gridlock-escape/index.html", "utf8");
+if (!gridlock.includes("submitScore('gridlock-escape'") || !gridlock.includes("gridlock-escape-first-win")) {
+  throw new Error("Gridlock Escape win score or achievement integration missing");
+}

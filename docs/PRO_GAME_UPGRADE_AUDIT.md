@@ -335,3 +335,18 @@ Validation: Source changes committed to main. CI and browser playtesting pending
 Commits: Rhythm Rocket `feabbe7`; Robo Rampage `e40cb0c`; Robot Rescue `6576fd5`; Shadow Strike `ba25f10`; Signal Siege `90755cf`.
 
 Validation: Source changes committed to main. CI and browser playtesting pending. Signal Siege's connectivity calculation is still simplified and should be tested against valid routes; mobile controls and collision balance also need browser QA. Not release-ready certified.
+
+
+## Batch 81–85 source review and gameplay improvements
+
+| Game | Finding | Change |
+|---|---|---|
+| Skate Street | Best score was session-only; focus loss could leave the run active. | Persisted best score and pause on browser focus loss. |
+| Sky Temple | Touch movement lacked pointer-cancel release and repeated starts could overlap loops. | Added cancel release and stop previous run before restart; blur clears movement. |
+| Skyline Sprint | Touch movement could stick when pointer leaves/cancels. | Added pointer leave/cancel release and blur reset. |
+| Snake Nova | Score progression was not recording a persistent best. | Added best-score HUD and local persistence. Note: its current source still presents a button-driven score loop rather than a full grid snake simulation; that larger gameplay redesign remains pending. |
+| Sound Sprint | Restart could leave a prior timed loop alive. | Stop prior run before initializing a new timer loop; pause on focus loss. |
+
+Commits: Skate Street `9e191db`; Sky Temple `d3d223f`; Skyline Sprint `a452ca1`; Snake Nova `cd17f24`; Sound Sprint `b5170ba`.
+
+Validation: Source changes committed to main. CI and browser playtesting pending. No release-ready certification; jump/platform reachability, obstacle fairness, Snake Nova's full mechanic, touch controls, and sound-sprint collision behavior need playtests.

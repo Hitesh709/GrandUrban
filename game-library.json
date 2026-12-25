@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 65,
-  "uniquePlayableGames": 65,
-  "notice": "65 hosted standalone game entries registered. Count is based on unique game IDs and dedicated entry files; gameplay depth and browser QA are tracked separately.",
+  "hostedCount": 75,
+  "uniquePlayableGames": 75,
+  "notice": "75 unique hosted game entries registered. Dedicated entry files exist; game mechanics depth and browser QA are tracked separately.",
   "games": [
     {
       "id": "neon-rush",
@@ -655,6 +655,106 @@
       "thumbnail": "🛰️",
       "status": "playable",
       "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "frostbite-fishing",
+      "title": "Frostbite Fishing",
+      "genre": "Fishing / Timing",
+      "description": "Frozen lake fishing-themed collection and survival challenge.",
+      "entry": "games/frostbite-fishing/index.html",
+      "thumbnail": "🎣",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "sundial-sentinel",
+      "title": "Sundial Sentinel",
+      "genre": "Light / Shadow Arcade",
+      "description": "Sunlit courtyard guardian challenge with collectible seal tokens.",
+      "entry": "games/sundial-sentinel/index.html",
+      "thumbnail": "🌞",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "lumen-labyrinth",
+      "title": "Lumen Labyrinth",
+      "genre": "Maze / Light Arcade",
+      "description": "Explore a luminous maze, gather energy motes, and evade roaming hazards.",
+      "entry": "games/lumen-labyrinth/index.html",
+      "thumbnail": "🔦",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "marble-monsoon",
+      "title": "Marble Monsoon",
+      "genre": "Rolling Physics Arcade",
+      "description": "Stormy marble arena with collectible rain gems and moving hazards.",
+      "entry": "games/marble-monsoon/index.html",
+      "thumbnail": "🔵",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "bamboo-balance",
+      "title": "Bamboo Balance",
+      "genre": "Precision Arcade",
+      "description": "Bamboo tower themed collection challenge with wind-swaying hazards.",
+      "entry": "games/bamboo-balance/index.html",
+      "thumbnail": "🎋",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "candy-comet",
+      "title": "Candy Comet",
+      "genre": "Cosmic Match Arcade",
+      "description": "Candy-comet themed arcade challenge with score collection and hazards.",
+      "entry": "games/candy-comet/index.html",
+      "thumbnail": "🍬",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "stormglass-sailor",
+      "title": "Stormglass Sailor",
+      "genre": "Sailing / Navigation Arcade",
+      "description": "Sailor-themed supply collection and hazard survival challenge.",
+      "entry": "games/stormglass-sailor/index.html",
+      "thumbnail": "⛵",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "botanical-bunker",
+      "title": "Botanical Bunker",
+      "genre": "Garden Strategy Arcade",
+      "description": "Bunker greenhouse themed challenge with plant tokens and roaming blight.",
+      "entry": "games/botanical-bunker/index.html",
+      "thumbnail": "🪴",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "trainyard-tactician",
+      "title": "Trainyard Tactician",
+      "genre": "Rail Routing Arcade",
+      "description": "Cargo rail yard themed token collection and hazard avoidance challenge.",
+      "entry": "games/trainyard-tactician/index.html",
+      "thumbnail": "🚂",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
+    },
+    {
+      "id": "skyforge-siege",
+      "title": "Skyforge Siege",
+      "genre": "Fantasy Arena Arcade",
+      "description": "Floating forge arena challenge with collectible sparks and moving raiders.",
+      "entry": "games/skyforge-siege/index.html",
+      "thumbnail": "⚔️",
+      "status": "playable",
+      "controls": "Arrow keys/WASD move; pointer/touch; R restart"
     }
   ]
 }

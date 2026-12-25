@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 24,
-  "uniquePlayableGames": 24,
-  "notice": "24 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 25,
+  "uniquePlayableGames": 25,
+  "notice": "25 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -245,6 +245,16 @@
       "thumbnail": "☁️",
       "status": "playable",
       "controls": "Arrow keys/A-D steer; Space/Up/W flap; touch drag/tap; R restarts"
+    },
+    {
+      "id": "lantern-keeper",
+      "title": "Lantern Keeper",
+      "genre": "Light Survival / Arcade",
+      "description": "Move through a shadowy village, gather fireflies to sustain your lantern glow, light twelve village lamps, and avoid roaming shadow wisps before the night drains your light.",
+      "entry": "games/lantern-keeper/index.html",
+      "thumbnail": "🏮",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or tap to move; R restarts"
     }
   ]
 }

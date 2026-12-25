@@ -92,7 +92,7 @@ if (!neonRush.includes("Premium neon city backdrop") || !neonRush.includes("Pers
 }
 
 const bikeRush = fs.readFileSync("bike-rush.html", "utf8");
-if (!bikeRush.includes("Animated dusk gradient") || !bikeRush.includes("Detailed glowing bike silhouette") || !bikeRush.includes("Neon city visuals")) {
+if (!bikeRush.includes("Animated dusk gradient") || !bikeRush.includes("Detailed glowing bike silhouette") || !bikeRush.includes("road glow and motion streaks") || !bikeRush.includes("horizon=x.createRadialGradient")) {
   throw new Error("Bike Rush visual upgrade hooks missing");
 }
 

@@ -123,41 +123,41 @@
     "id": 16,
     "title": "Robo Rampage",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/robo-rampage.html",
+    "description": "Pilot a combat bot, blast hostile drones, collect scrap and survive escalating arena waves."
   },
   {
     "id": 17,
     "title": "Cosmic Blaster",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/cosmic-blaster.html",
+    "description": "Fly a starfighter through cosmic threats, fire at invaders and gather shield stars."
   },
   {
     "id": 18,
     "title": "Gravity Breaker",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/gravity-breaker.html",
+    "description": "Flip gravity to dodge falling hazards, thread platforms and collect gravity shards."
   },
   {
     "id": 19,
     "title": "Ninja Neon",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/ninja-neon.html",
+    "description": "Dash between rooftops, slice through target drones and collect glowing energy coins."
   },
   {
     "id": 20,
     "title": "Crystal Caverns",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/crystal-caverns.html",
+    "description": "Explore a luminous cave, dodge cave creatures and mine crystals before time runs out."
   },
   {
     "id": 21,

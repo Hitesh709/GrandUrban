@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 16,
-  "uniquePlayableGames": 16,
-  "notice": "16 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 17,
+  "uniquePlayableGames": 17,
+  "notice": "17 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -165,6 +165,16 @@
       "thumbnail": "🌀",
       "status": "playable",
       "controls": "Left/right or A/D switch lanes; Space or tap phase dash; swipe on touch; R restarts"
+    },
+    {
+      "id": "pulseforge",
+      "title": "Pulseforge",
+      "genre": "Rhythm / Circuit Defense",
+      "description": "Synchronize pulses to a moving timing ring, hit perfect beats to build combos and reactor output, and keep grid stability alive as tempo accelerates.",
+      "entry": "games/pulseforge/index.html",
+      "thumbnail": "⚡",
+      "status": "playable",
+      "controls": "Space/Enter or tap the arena on beat; R restarts"
     }
   ]
 }

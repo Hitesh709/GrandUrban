@@ -260,3 +260,18 @@ Validation: changes committed to main after source review. CI and browser playte
 Commits: Mind Maze `ca59456`; Mini Dungeon `7110be6`; Mini Golf Galaxy `b4e06f2`; Mirror Match `ed7e554`; Moon Boots `ed8de5b`.
 
 Validation status: source edits committed; CI and browser playtests still needed. In particular verify Mini Dungeon room/exit/key balance, golf challenge score fairness, generated puzzle target usability, mirror pattern UI on narrow screens, and touch cancellation on mobile.
+
+
+## Batch 56–60 source review and gameplay/input fixes
+
+| Game | Source finding | Change |
+|---|---|---|
+| Mystic Forest | Challenge had score/round/goal but no persistent best-score feedback. | Added locally stored best score and a Best HUD counter; goal progression remains an endless escalating score challenge. |
+| Neon Drift | Drag/steer input could remain active after pointer cancellation or leaving a touch button. | Added pointer-cancel cleanup, release-on-leave for steering buttons, and window-blur input reset. |
+| Ninja Neon | Restart called a fresh animation loop without cancelling the prior loop; touch movement could stick when pointer ended outside the button. | Added animation-frame cancellation before reset, pointer leave/cancel cleanup and blur key-state reset. |
+| Nitro Rush | Held boost could remain active if touch input was cancelled or the browser lost focus. | Added pointer-cancel and window-blur release behavior for boost. |
+| Number Nexus | The random target pattern was hidden and hints only gave a tile index, making the puzzle goal hard to act on. | Added Show/Hide Target and a hint that states the required ON/OFF state for the next mismatched tile. |
+
+Commits: Mystic Forest `c5512e0`; Neon Drift `a5e0e23`; Ninja Neon `eaff059`; Nitro Rush `82ac718`; Number Nexus `544777d`.
+
+Validation: targeted source changes committed to main. CI and browser playtests are still required; test Mystic Forest score/goal progression, Neon Drift and Nitro Rush touch release on mobile, Ninja Neon restart loop and collision behavior, and Number Nexus target/hint clarity on narrow screens. These source fixes are not a production-ready certification.

@@ -82,3 +82,7 @@ if (!neonRush.includes("GrandUrbanEngine.gameOver({score,won:false,reason:'crash
 if (engine.includes("if(r&&r.accepted)G.gameOver")) {
   throw new Error("Score submission must not trigger game-over event");
 }
+
+if (!neonRush.includes("Dramatic boost trails") || !neonRush.includes("Animated road-side neon pylons") || !neonRush.includes("Collectible-style score sparkles") || !neonRush.includes("boosting?'#ffd35a':'#12bde8'")) {
+  throw new Error("Neon Rush visual upgrade hooks missing");
+}

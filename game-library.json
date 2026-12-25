@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 21,
-  "uniquePlayableGames": 21,
-  "notice": "21 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 22,
+  "uniquePlayableGames": 22,
+  "notice": "22 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -215,6 +215,16 @@
       "thumbnail": "🌊",
       "status": "playable",
       "controls": "Click/tap pipe tiles to rotate; R resets stage; Next stage advances"
+    },
+    {
+      "id": "voltage-voyage",
+      "title": "Voltage Voyage",
+      "genre": "Energy Maze / Survival Puzzle",
+      "description": "Navigate a circuit grid, activate every power node, collect battery cells, avoid grounding hazards, and reach the exit before charge runs out across six stages.",
+      "entry": "games/voltage-voyage/index.html",
+      "thumbnail": "⚡",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or swipe to move; R restarts stage"
     }
   ]
 }

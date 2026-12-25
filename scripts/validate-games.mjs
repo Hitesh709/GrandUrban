@@ -100,3 +100,8 @@ const pixelPlatformer = fs.readFileSync("pixel-platformer.html", "utf8");
 if (!pixelPlatformer.includes("Candy-colored fantasy sky") || !pixelPlatformer.includes("Glowing platforms") || !pixelPlatformer.includes("Cute animated hero")) {
   throw new Error("Pixel Platformer visual upgrade hooks missing");
 }
+
+const retroBlaster = fs.readFileSync("retro-blaster.html", "utf8");
+if (!retroBlaster.includes("Deep-space arcade scene") || !retroBlaster.includes("laser bloom") || !retroBlaster.includes("Glowing spaceship")) {
+  throw new Error("Retro Blaster visual upgrade hooks missing");
+}

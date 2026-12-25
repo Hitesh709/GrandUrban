@@ -491,3 +491,8 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Candy Canyon** (`77beb4365522a7ffcd3dec33a251fb416c9a600b`): corrected a missing callback closure introduced in the enemy game-over handling. Earlier Candy Canyon commits failed static QA with `SyntaxError: Unexpected token ')'`; this follow-up addresses that reported syntax blocker. CI rerun pending.
 - **Aqua Velocity** (`da48a05d7405a78ab4027725028c164ff35301aa`): obstacles and bubbles now spawn across the three depth lanes instead of being tied to the swimmer's current lane; collision/collection requires matching lane, making swim-depth changes a meaningful dodge/collection mechanic. CI pending.
 - Browser and touch playtesting remains outstanding.
+
+
+### Phase 2 follow-up — Aqua Velocity syntax fix and Asteroid Ace feedback
+- **Aqua Velocity** (`b74a692197ae9889c898ca7b27d6e419d07a5217`): fixed CI-reported JavaScript syntax; the `let lane` spawn logic is now enclosed in a block under its conditional. Earlier lane-mechanics commit failed static QA with `Lexical declaration cannot appear in a single-statement context`.
+- **Asteroid Ace** (`75d5581f8075eb5004b606ecef693b2482521f01`): added a short hit-invulnerability window and blinking ship feedback so a collision does not instantly drain energy through repeated frame overlap. CI pending; browser playtest outstanding.

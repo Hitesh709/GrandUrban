@@ -496,3 +496,7 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 ### Phase 2 follow-up — Aqua Velocity syntax fix and Asteroid Ace feedback
 - **Aqua Velocity** (`b74a692197ae9889c898ca7b27d6e419d07a5217`): fixed CI-reported JavaScript syntax; the `let lane` spawn logic is now enclosed in a block under its conditional. Earlier lane-mechanics commit failed static QA with `Lexical declaration cannot appear in a single-statement context`.
 - **Asteroid Ace** (`75d5581f8075eb5004b606ecef693b2482521f01`): added a short hit-invulnerability window and blinking ship feedback so a collision does not instantly drain energy through repeated frame overlap. CI pending; browser playtest outstanding.
+
+
+### Phase 2 follow-up — Battle Bots Arena
+- **Battle Bots Arena** (`b02552d081c5fe48fb6ce49a6e8a3f86f94117c5`): repair and weapon upgrade now consume a combat turn and trigger the rival's response, preventing risk-free mid-fight utility actions. Repair is blocked at full health; rival damage gradually increases as rounds progress. CI pending; browser balance/playtest outstanding.

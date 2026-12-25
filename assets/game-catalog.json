@@ -798,5 +798,45 @@
     "status": "Playable",
     "url": "/games/final-orbit.html",
     "description": "Orbit a tiny planet, switch lanes to evade obstacles, and survive for a high score."
+  },
+  {
+    "id": 101,
+    "title": "Star Catcher",
+    "category": "Arcade",
+    "status": "Playable",
+    "url": "/games/star-catcher.html",
+    "description": "Catch falling stars, dodge meteor bombs, and chase combo points."
+  },
+  {
+    "id": 102,
+    "title": "Word Wizard",
+    "category": "Puzzle",
+    "status": "Playable",
+    "url": "/games/word-wizard.html",
+    "description": "Type words against a countdown to score and level up."
+  },
+  {
+    "id": 103,
+    "title": "Maze Runner",
+    "category": "Puzzle",
+    "status": "Playable",
+    "url": "/games/maze-runner.html",
+    "description": "Find the key, then navigate the maze to unlock the exit."
+  },
+  {
+    "id": 104,
+    "title": "Color Clash",
+    "category": "Casual",
+    "status": "Playable",
+    "url": "/games/color-clash.html",
+    "description": "React to target colors, avoid decoys, and build a streak."
+  },
+  {
+    "id": 105,
+    "title": "Tower Stack",
+    "category": "Arcade",
+    "status": "Playable",
+    "url": "/games/tower-stack.html",
+    "description": "Drop moving slabs precisely and build an aligned tower."
   }
 ]

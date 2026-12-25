@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 19,
-  "uniquePlayableGames": 19,
-  "notice": "19 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 20,
+  "uniquePlayableGames": 20,
+  "notice": "20 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -195,6 +195,16 @@
       "thumbnail": "🧲",
       "status": "playable",
       "controls": "Space or tap to switch polarity; Arrow keys/WASD apply thrusters; R restarts"
+    },
+    {
+      "id": "prism-breaker",
+      "title": "Prism Breaker",
+      "genre": "Optics Puzzle / Laser Logic",
+      "description": "Rotate mirrors to redirect laser beams, split colors through prisms, and illuminate matching crystal receivers in five increasingly challenging stages with limited turns.",
+      "entry": "games/prism-breaker/index.html",
+      "thumbnail": "🔷",
+      "status": "playable",
+      "controls": "Click/tap mirror tiles to rotate; R resets current stage"
     }
   ]
 }

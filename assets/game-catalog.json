@@ -379,65 +379,65 @@
     "id": 48,
     "title": "Bowling Boss",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/bowling-boss.html",
+    "description": "Aim your lane, set power, and roll for strikes and spares in a ten-frame bowling challenge."
   },
   {
     "id": 49,
     "title": "Volley Vortex",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/volley-vortex.html",
+    "description": "Keep the volleyball rally alive: time your taps, send shots over the net, and rack up points."
   },
   {
     "id": 50,
     "title": "Mini Golf Galaxy",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/mini-golf-galaxy.html",
+    "description": "Put your way through cosmic mini-golf with adjustable aim, shot power, obstacles, and a par score."
   },
   {
     "id": 51,
     "title": "Deep Sea Dive",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/deep-sea-dive.html",
+    "description": "Dive through the ocean, collect pearls, dodge jellyfish, and watch your oxygen on the way down."
   },
   {
     "id": 52,
     "title": "Lost Temple",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/lost-temple.html",
+    "description": "Navigate temple chambers, gather relics, and avoid traps in a quick treasure-run adventure."
   },
   {
     "id": 53,
     "title": "Mystic Forest",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/mystic-forest.html",
+    "description": "Wander a magical forest, collect glowing berries, and dodge roaming forest creatures."
   },
   {
     "id": 54,
     "title": "Polar Expedition",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/polar-expedition.html",
+    "description": "Explore icy terrain, gather supply flags, and avoid cracks while racing the cold."
   },
   {
     "id": 55,
     "title": "Volcano Escape",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/volcano-escape.html",
+    "description": "Race away from rising lava, leap over rocks, and collect escape tokens before time runs out."
   },
   {
     "id": 56,

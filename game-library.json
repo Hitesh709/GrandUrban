@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 18,
-  "uniquePlayableGames": 18,
-  "notice": "18 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 19,
+  "uniquePlayableGames": 19,
+  "notice": "19 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -185,6 +185,16 @@
       "thumbnail": "❄️",
       "status": "playable",
       "controls": "Arrow keys/WASD or tap adjacent tiles to move; R restarts"
+    },
+    {
+      "id": "magnetron",
+      "title": "Magnetron",
+      "genre": "Physics Arcade / Precision",
+      "description": "Guide an energy orb through a magnetic chamber by switching attract/repel polarity around charged pylons, using inertia and thrusters to collect flux sparks and reach the exit portal.",
+      "entry": "games/magnetron/index.html",
+      "thumbnail": "🧲",
+      "status": "playable",
+      "controls": "Space or tap to switch polarity; Arrow keys/WASD apply thrusters; R restarts"
     }
   ]
 }

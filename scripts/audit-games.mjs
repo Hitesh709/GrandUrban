@@ -1,51 +1,59 @@
 #!/usr/bin/env node
 /**
- * GrandUrban game library QA audit.
+ * GrandUrban static-game QA.
  * Run from repository root: node scripts/audit-games.mjs
- * Checks manifest paths, duplicate IDs/URLs, HTML basics, and polish-kit adoption.
+ * Checks the real games/ directory (the project has no game-library.json manifest),
+ * basic HTML structure, page titles, script tags, and local asset references.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 
-const manifestPath = path.resolve('game-library.json');
-if (!fs.existsSync(manifestPath)) {
-  console.error('FAIL: game-library.json not found in repository root.');
+const root = process.cwd();
+const gamesDir = path.join(root, 'games');
+const errors = [];
+const warnings = [];
+if (!fs.existsSync(gamesDir) || !fs.statSync(gamesDir).isDirectory()) {
+  console.error('FAIL: games/ directory not found.');
   process.exit(1);
 }
-let manifest;
-try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); }
-catch (e) { console.error('FAIL: invalid JSON manifest:', e.message); process.exit(1); }
-
-const games = Array.isArray(manifest) ? manifest : (manifest.games || manifest.library || []);
-if (!Array.isArray(games) || games.length === 0) {
-  console.error('FAIL: manifest has no recognized non-empty games array.');
+const files = fs.readdirSync(gamesDir).filter(name => /\.html?$/i.test(name)).sort();
+if (!files.length) {
+  console.error('FAIL: games/ contains no HTML games.');
   process.exit(1);
 }
-const errors = [], warnings = [], ids = new Set(), urls = new Set();
-let existing = 0, missing = 0, htmlCount = 0, polished = 0;
-for (const [i, game] of games.entries()) {
-  const id = String(game.id ?? game.slug ?? game.title ?? i);
-  const entry = game.entry ?? game.url ?? game.path ?? game.href;
-  if (!entry) { warnings.push(`Game #${i + 1} (${id}) has no entry/path field.`); continue; }
-  if (ids.has(id)) errors.push(`Duplicate game ID/title: ${id}`);
-  ids.add(id);
-  if (urls.has(entry)) errors.push(`Duplicate game entry: ${entry}`);
-  urls.add(entry);
-  const local = String(entry).replace(/^\//, '').split(/[?#]/)[0];
-  if (/^https?:\/\//i.test(local)) { warnings.push(`External game URL not checked locally: ${entry}`); continue; }
-  if (!fs.existsSync(local)) { missing++; errors.push(`Missing game file: ${entry}`); continue; }
-  existing++;
-  if (local.endsWith('.html') || local.endsWith('.htm')) {
-    htmlCount++;
-    const html = fs.readFileSync(local, 'utf8');
-    if (!/<html[\s>]/i.test(html)) warnings.push(`No <html> root found: ${entry}`);
-    if (!/<title[\s>]/i.test(html)) warnings.push(`Missing page title: ${entry}`);
-    if (html.includes('/assets/game-polish.js') || html.includes('assets/game-polish.js')) polished++;
-    else warnings.push(`Polish kit not integrated: ${entry}`);
+const ids = new Set();
+let scripts = 0;
+for (const name of files) {
+  const file = path.join(gamesDir, name);
+  const html = fs.readFileSync(file, 'utf8');
+  if (!/<html(?:\s|>)/i.test(html)) errors.push(`Missing <html> root: games/${name}`);
+  if (!/<head(?:\s|>)/i.test(html) || !/<body(?:\s|>)/i.test(html)) errors.push(`Missing head/body: games/${name}`);
+  if (!/<title(?:\s|>)/i.test(html)) errors.push(`Missing page title: games/${name}`);
+  if (!/<script(?:\s|>)/i.test(html)) warnings.push(`No script element found: games/${name}`);
+  else scripts++;
+  const idMatches = [...html.matchAll(/\bid=["']([^"']+)["']/gi)].map(match => match[1]);
+  const seenInFile = new Set();
+  for (const id of idMatches) {
+    if (seenInFile.has(id)) warnings.push(`Repeated DOM id "${id}" in games/${name}`);
+    seenInFile.add(id);
+  }
+  for (const match of html.matchAll(/(?:src|href)=["']([^"'#]+)["']/gi)) {
+    const ref = match[1];
+    if (/^(?:https?:|data:|javascript:|mailto:|tel:|\/\/)/i.test(ref)) continue;
+    const local = path.resolve(path.dirname(file), ref.split(/[?#]/)[0]);
+    if (!fs.existsSync(local)) errors.push(`Broken local reference "${ref}" in games/${name}`);
   }
 }
-console.log(`GrandUrban QA: ${games.length} manifest entries; ${existing} local files found; ${missing} missing; ${htmlCount} HTML pages; ${polished} pages using polish kit.`);
+const indexPath = path.join(root, 'index.html');
+if (!fs.existsSync(indexPath)) errors.push('Missing root index.html');
+else {
+  const index = fs.readFileSync(indexPath, 'utf8');
+  for (const name of files) {
+    if (!index.includes(name)) warnings.push(`Game not referenced by index.html: ${name}`);
+  }
+}
+console.log(`GrandUrban QA: ${files.length} game pages inspected; ${scripts} contain scripts; ${warnings.length} warning(s); ${errors.length} error(s).`);
 for (const warning of warnings) console.warn('WARN:', warning);
 for (const error of errors) console.error('ERROR:', error);
 if (errors.length) process.exit(1);
-console.log('PASS: no missing files or duplicate IDs/entries detected.');
+console.log('PASS: game pages, titles, and local references are valid.');

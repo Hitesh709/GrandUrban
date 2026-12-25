@@ -105,3 +105,12 @@ const retroBlaster = fs.readFileSync("retro-blaster.html", "utf8");
 if (!retroBlaster.includes("Deep-space arcade scene") || !retroBlaster.includes("animated nebula, stars, planets and laser bloom") || !retroBlaster.includes("g.createRadialGradient") || !retroBlaster.includes("g.shadowBlur=25")) {
   throw new Error("Retro Blaster visual upgrade hooks missing");
 }
+
+const tankArena = fs.readFileSync("tank-arena.html", "utf8");
+if (!tankArena.includes("Neon-lit tank chassis") || !tankArena.includes("ARENA CLEARED!") || !tankArena.includes("GrandUrbanEngine.gameOver({score,won:true,reason:'arena-cleared'})")) {
+  throw new Error("Tank Arena visual/completion feedback missing");
+}
+const spaceDefender = fs.readFileSync("space-defender.html", "utf8");
+if (!spaceDefender.includes("Animated starfield") || !spaceDefender.includes("Glowing alien ship silhouettes") || !spaceDefender.includes("GALAXY SAVED!") || !spaceDefender.includes("GrandUrbanEngine.gameOver({score,won:true,reason:'wave-cleared'})")) {
+  throw new Error("Space Defender visual/completion feedback missing");
+}

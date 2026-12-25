@@ -372,3 +372,14 @@ CI run #342 passed for the earlier Shadow Strike repair commit `3a139a5`; that w
 - Subzero Station (`5b02343`): loop generation token prevents old animation loops from continuing after restart.
 
 Source updates committed. CI and browser playtests are pending; this batch has not yet been marked CI-passed or browser-verified.
+
+
+## Alphabetical gameplay batch 91–95 (Dec 25, 2026)
+
+- Switch Storm (`9418686`): repaired malformed nested functions and implemented a working 4×4 Lights Out puzzle with row-safe orthogonal toggles, move count, score, win detection and restart.
+- Synth Runner (`7a14433`): removed score farming on obstacle reset and cancels prior animation frame on restart to avoid duplicate loops.
+- Tap Titan (`6874407`): replaced arbitrary random click points with a titan HP damage loop, health display, defeat bonus and escalating enemy levels.
+- Tempo Twins (`2fbdccf`): randomized rhythm cue sequences with increasing sequence length, accuracy tracking, miss counter and a 10-round victory state.
+- Tennis Blitz (`e26cc0e`): replaced endless random score clicks with a finite first-to-five match, shot-specific success odds, match end and restart lock.
+
+CI/browser verification pending; this batch is source-committed but not yet labeled CI-passed or browser-tested.

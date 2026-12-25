@@ -43,7 +43,7 @@ Scores are provisional static-code assessments, not playtest scores.
 ## Batch 1 acceptance
 - [x] Inventory and source-level review of games 1–10
 - [x] Document specific per-game gaps and baseline scores
-- [ ] Individual gameplay upgrades committed
-- [ ] Automated tests / syntax checks
-- [ ] Browser gameplay and responsive validation
+- [x] Shared arcade framework upgrade committed (persistent best-score tracking; per-game mechanic overhaul remains deferred)
+- [ ] Automated tests / syntax checks (not run locally)
+- [ ] Browser gameplay and responsive validation (not run)
 - [ ] Re-score after validation

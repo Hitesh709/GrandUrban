@@ -245,3 +245,18 @@ Validation: source changes committed on main. Automated CI and browser playtests
 Commits: Lunar Loop `4126ea1`; Maze Runner `8138092`; Mech Mayhem `3102887`; Melody Match `0cb97c6`; Meteor Miner `403acaf`.
 
 Validation: changes committed to main after source review. CI and browser playtesting remain required, especially maze route/key reachability, orbital collision timing, shooter damage/input behavior, memory-game delayed state transitions, and pointer-target accuracy on scaled canvases. No release-ready claim is made.
+
+
+## Batch 51–55 source review and gameplay fixes
+
+| Game | Upgrade |
+|---|---|
+| Mind Maze | Made the randomized target pattern visible and improved tile-specific hint feedback so puzzle goal is understandable and actionable. |
+| Mini Dungeon | Clamped HP after monster damage and set a terminal defeated state at zero health to prevent further room progression. |
+| Mini Golf Galaxy | Added a finite 10-action shot challenge and completion message with restart resetting shot count. |
+| Mirror Match | Exposed a reversed target pattern and changed win/hint comparisons to the mirrored arrangement, differentiating the puzzle from Mind Maze. |
+| Moon Boots | Added pointer-cancel handling to touch movement controls to prevent stuck direction input when touch is interrupted. |
+
+Commits: Mind Maze `ca59456`; Mini Dungeon `7110be6`; Mini Golf Galaxy `b4e06f2`; Mirror Match `ed7e554`; Moon Boots `ed8de5b`.
+
+Validation status: source edits committed; CI and browser playtests still needed. In particular verify Mini Dungeon room/exit/key balance, golf challenge score fairness, generated puzzle target usability, mirror pattern UI on narrow screens, and touch cancellation on mobile.

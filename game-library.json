@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 55,
-  "uniquePlayableGames": 55,
-  "notice": "55 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 65,
+  "uniquePlayableGames": 65,
+  "notice": "65 hosted standalone game entries registered. Count is based on unique game IDs and dedicated entry files; gameplay depth and browser QA are tracked separately.",
   "games": [
     {
       "id": "neon-rush",
@@ -555,6 +555,106 @@
       "thumbnail": "🌊",
       "status": "playable",
       "controls": "Arrows/WASD swim; collect 8 treasures and air bubbles; R restart"
+    },
+    {
+      "id": "clockwork-heist",
+      "title": "Clockwork Heist",
+      "genre": "Stealth Arcade",
+      "description": "Collect vault tokens while avoiding moving sentinels in a clockwork-themed arena.",
+      "entry": "games/clockwork-heist/index.html",
+      "thumbnail": "🕵️",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "volcano-vault",
+      "title": "Volcano Vault",
+      "genre": "Hazard Survival Arcade",
+      "description": "Collect crystals and dodge patrol hazards in a volcanic arena.",
+      "entry": "games/volcano-vault/index.html",
+      "thumbnail": "🌋",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "sushi-sprint",
+      "title": "Sushi Sprint",
+      "genre": "Collection Arcade",
+      "description": "Gather ingredient tokens and avoid moving hazards in a sushi-themed arena.",
+      "entry": "games/sushi-sprint/index.html",
+      "thumbnail": "🍣",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "orbit-orchard",
+      "title": "Orbit Orchard",
+      "genre": "Space Collection Arcade",
+      "description": "Collect glowing seeds and evade moving hazards in an orbital garden.",
+      "entry": "games/orbit-orchard/index.html",
+      "thumbnail": "🪐",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "dragon-post",
+      "title": "Dragon Post",
+      "genre": "Flight-Themed Arcade",
+      "description": "Collect parcel tokens and dodge patrol hazards in a sky-canyon arena.",
+      "entry": "games/dragon-post/index.html",
+      "thumbnail": "🐉",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "kingdom-kite",
+      "title": "Kingdom Kite",
+      "genre": "Sky Collection Arcade",
+      "description": "Gather ribbon stars and avoid storm hazards in a kite-festival arena.",
+      "entry": "games/kingdom-kite/index.html",
+      "thumbnail": "🪁",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "mosaic-mystery",
+      "title": "Mosaic Mystery",
+      "genre": "Arcade / Collection",
+      "description": "Collect mosaic fragments and avoid moving hazards in an ancient puzzle-themed arena.",
+      "entry": "games/mosaic-mystery/index.html",
+      "thumbnail": "🧩",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "subzero-signal",
+      "title": "Subzero Signal",
+      "genre": "Rescue-Themed Survival Arcade",
+      "description": "Gather beacon parts while dodging hazards in a snowy rescue zone.",
+      "entry": "games/subzero-signal/index.html",
+      "thumbnail": "📡",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "haunted-harvest",
+      "title": "Haunted Harvest",
+      "genre": "Halloween Survival Arcade",
+      "description": "Collect moon pumpkins and avoid roaming ghosts in a haunted patch.",
+      "entry": "games/haunted-harvest/index.html",
+      "thumbnail": "🎃",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
+    },
+    {
+      "id": "asteroid-architect",
+      "title": "Asteroid Architect",
+      "genre": "Space Survival Arcade",
+      "description": "Collect space components and dodge hazards in a drifting asteroid field.",
+      "entry": "games/asteroid-architect/index.html",
+      "thumbnail": "🛰️",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; pointer/touch; R restart"
     }
   ]
 }

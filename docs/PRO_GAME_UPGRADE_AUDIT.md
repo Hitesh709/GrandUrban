@@ -500,3 +500,12 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 
 ### Phase 2 follow-up — Battle Bots Arena
 - **Battle Bots Arena** (`b02552d081c5fe48fb6ce49a6e8a3f86f94117c5`): repair and weapon upgrade now consume a combat turn and trigger the rival's response, preventing risk-free mid-fight utility actions. Repair is blocked at full health; rival damage gradually increases as rounds progress. CI pending; browser balance/playtest outstanding.
+
+
+### Phase 2 — Five-game follow-up batch
+- **Cafe Dash** (`0c479933d7b522cedba258fb4ac081a59202b5d3`): persist best score locally whenever an order is served.
+- **Castle Quest** (`ff9a710cb57fda34530ba2e12675f0ae7cf9787e`): show a visible game-over overlay and restart guidance when enemy damage consumes the final heart.
+- **Circuit Courier** (`a8039a64dcf0df601f54bf9631baa443f9c74dc8`): explicitly clear paused state on run end to avoid stale pause state carrying into subsequent run UI.
+- **Cloud Climber** (`c415104159f770e1d340058fe595f3c58efd2201`): show a visible game-over overlay and restart guidance when enemy damage consumes the final heart.
+- **Coin Cascade** (`761a364454595e447473c839bc69d5f4d8974ce0`): action button now alternates deterministic left/right movement instead of choosing a random direction, improving player control predictability.
+- Static CI and browser/mobile playtesting pending for this batch.

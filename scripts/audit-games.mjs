@@ -39,8 +39,8 @@ for (const name of files) {
   else scripts++;
 
   // Validate inline JavaScript syntax using Node's parser (no browser globals executed).
-  for (const [index, match] of [...html.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi)].entries()) {
-    if (/\\bsrc\\s*=/i.test(match[1]) || !match[2].trim()) continue;
+  for (const [index, match] of [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].entries()) {
+    if (/\bsrc\s*=/i.test(match[1]) || !match[2].trim()) continue;
     const jsPath = path.join(syntaxTempDir, `${name.replace(/[^a-z0-9_-]/gi, '_')}-${index}.js`);
     fs.writeFileSync(jsPath, match[2]);
     const parsed = spawnSync(process.execPath, ['--check', jsPath], { encoding: 'utf8' });

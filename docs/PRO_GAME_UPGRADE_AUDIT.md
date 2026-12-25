@@ -156,3 +156,17 @@ Review games 11–20 (Cafe Dash through Crystal Caverns), identify critical mech
 - Cricket Smash six-ball innings / wickets / best score: commit `15f2cf511516e0b1555dea01784dcaeecc4d4013`.
 - These are source changes committed on `main`; browser gameplay validation and scoring balance tests remain pending.
 - Remaining games in this batch are audited at source level but not fully upgraded. Do not mark the batch complete as a professional transformation.
+
+
+## Batch 11–20 findings remediation update
+
+Remediation commits on main:
+- Cafe Dash `5180665`: customer card selection, serve selected order, score reward adjusted, shift ends on expired patience instead of continuing timer.
+- Circuit Courier `ba1804f`: explicit 5-cell delivery objective and delivery-complete state.
+- Coin Cascade `26b790b`: combo multiplier/streak display, hazard resets combo, best score visible and saved on run end.
+- Color Clash `811f9c3`: persistent best score and score-driven round HUD.
+- Cosmic Blaster `37cb973`: action cooldown to reduce unlimited instant clearing; persistent best score/HUD.
+- Candy Canyon `76c81ca`, Castle Quest `b332438`, Cloud Climber `4c9ddab`: visible finish portal and finish-state objective added.
+- Color Circuit target pattern `03b4495`; Cricket Smash six-ball innings `15f2cf5` remain in place.
+
+Important limitation: these are targeted code-level remediations, not a complete redesign. Candy Canyon and Castle Quest still share much of the procedural platformer structure; Castle-specific keys/quest/level content is not implemented. Cloud Climber still uses a side-scrolling platform course rather than true vertical ascent. Full authored levels, browser playtests, scoring balance, and accessibility review remain open. CI is necessary but not equivalent to gameplay QA.

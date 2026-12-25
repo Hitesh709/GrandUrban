@@ -95,3 +95,8 @@ const bikeRush = fs.readFileSync("bike-rush.html", "utf8");
 if (!bikeRush.includes("Animated dusk gradient") || !bikeRush.includes("Detailed glowing bike silhouette") || !bikeRush.includes("Neon city visuals")) {
   throw new Error("Bike Rush visual upgrade hooks missing");
 }
+
+const pixelPlatformer = fs.readFileSync("pixel-platformer.html", "utf8");
+if (!pixelPlatformer.includes("Candy-colored fantasy sky") || !pixelPlatformer.includes("Glowing platforms") || !pixelPlatformer.includes("Cute animated hero")) {
+  throw new Error("Pixel Platformer visual upgrade hooks missing");
+}

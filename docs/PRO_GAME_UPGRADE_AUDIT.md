@@ -61,11 +61,11 @@ Gameplay/fun 20, visuals 15, controls 10, systems/completeness 15, AI/mechanics 
 - `games/goal-rush.html` — queued for source audit
 - `games/gravity-breaker.html` — queued for source audit
 - `games/grid-commander.html` — queued for source audit
-- `games/hex-wars.html` — queued for source audit
-- `games/hexa-hive.html` — queued for source audit
-- `games/hoop-hero.html` — queued for source audit
-- `games/idle-planet.html` — queued for source audit
-- `games/jungle-jumper.html` — queued for source audit
+- `games/hex-wars.html` — source audited + tactical territory loop upgraded; playtest pending
+- `games/hexa-hive.html` — source audited + tile-flip puzzle loop upgraded; playtest pending
+- `games/hoop-hero.html` — source audited + finite 10-shot basketball challenge upgraded; playtest pending
+- `games/idle-planet.html` — source audited + tap energy and passive production loop upgraded; playtest pending
+- `games/jungle-jumper.html` — source audited + explicit jungle portal completion added; playtest pending
 - `games/kingdom-keeper.html` — queued for source audit
 - `games/laser-labyrinth.html` — queued for source audit
 - `games/laser-legends.html` — queued for source audit
@@ -200,3 +200,18 @@ Validation: source changes committed. CI and browser playtesting are pending; th
 Commits: Fruit Frenzy `2ff6455`; Gem Pop `ecee571`; Goal Rush `123ef07`; Gravity Breaker `c3c3c1d`; Grid Commander `fe2b79a`.
 
 Validation: source commits completed; CI and browser playtests pending. Gem Pop is now a simple catch/avoid game, not a genuine match-three system; Goal Rush outcomes still use random resolution, and Grid Commander is a lightweight turn-based encounter loop rather than deep tactical AI. Further game-specific design and playtesting are needed.
+
+
+## Batch 36–40 source review and gameplay upgrades
+
+| Game | Source finding | Change |
+|---|---|---|
+| Hex Wars | Tactical button only awarded random points; displayed board was decorative and territory could not be claimed. | Added clickable territory map, adjacency-based player claims, rival expansion, turn tracking, territory comparison and match-end result. |
+| Hexa Hive | Nested initialization/draw code was difficult to follow and puzzle had no defined objective beyond claiming cells. | Replaced with 4×4 lights-out style puzzle: each click toggles the tile and orthogonal neighbors, move counter/score and solved-state message. |
+| Hoop Hero | Nine shot-label buttons produced random score with no attempt limit or match conclusion. | Added 10-shot challenge, differentiated shot success rates, scoring/streak and final buzzer result/restart. |
+| Idle Planet | Decorative orbit canvas and action button awarded points without idle-resource progression. | Added planet tap energy, upgrade thresholds, level/goal tracking and passive energy production after upgrades. |
+| Jungle Jumper | Platforming, pickups and enemies existed, but course had no reachable explicit finish objective. | Added visible finish portal at course end and cleared-stage message/state. |
+
+Commits: Hex Wars `c1da6c0`; Hexa Hive `ff2c2e4`; Hoop Hero `16c1fbe`; Idle Planet `b08e4b5`; Jungle Jumper `b617786`.
+
+Validation: source-level changes committed on main. Automated CI and browser playtests must still verify the updated scripts, input behavior, puzzle solvability, scoring balance, portal reachability, mobile interaction and restart edge cases. These changes are targeted upgrades, not a claim of production-ready game quality.

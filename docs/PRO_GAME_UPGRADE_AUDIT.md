@@ -383,3 +383,14 @@ Source updates committed. CI and browser playtests are pending; this batch has n
 - Tennis Blitz (`e26cc0e`): replaced endless random score clicks with a finite first-to-five match, shot-specific success odds, match end and restart lock.
 
 CI/browser verification pending; this batch is source-committed but not yet labeled CI-passed or browser-tested.
+
+
+## Alphabetical gameplay batch 96–100 (Dec 25, 2026)
+
+- Tile Tactician (`d4ee7a1`): solved state locks tile controls and reports move count.
+- Time Traveler (`bfc7cd4`): restart generation token prevents overlapping loops; best score is stored and loaded.
+- Tiny Titan (`66c2810`): restart cancels old animation frame and clears input state; game-over now halts scheduling.
+- Tower Stack (`0edbc9f`): best-height storage guarded for restricted storage environments and game feedback clarified.
+- Tower Tactics (`e72701f`): replaced random score-only actions with a grid territory advance/capture mechanic, adjacent enemy claiming, objective scoring and turn limit.
+
+CI/browser verification pending for this batch; source updates committed but not yet labeled CI-passed or browser-tested.

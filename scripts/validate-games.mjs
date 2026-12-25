@@ -31,7 +31,16 @@ if (manifest.hostedCount !== playable.length) {
 if (manifest.uniquePlayableGames !== playable.length) {
   throw new Error(`uniquePlayableGames ${manifest.uniquePlayableGames} does not match playable entries ${playable.length}`);
 }
-// Syntax-check inline JavaScript in every registered playable HTML build.\nfor (const game of playable) {\n  const source = fs.readFileSync(game.entry, "utf8");\n  const scripts = [...source.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)];\n  if (scripts.length === 0) throw new Error("Playable game has no inline script: " + game.entry);\n  for (let i = 0; i < scripts.length; i++) {\n    try { new Function(scripts[i][1]); }\n    catch (error) { throw new Error("JavaScript syntax error in " + game.entry + " inline script " + (i + 1) + ": " + error.message); }\n  }\n}\n\nif (!fs.existsSync("index.html") || !fs.existsSync("play.html") || !fs.existsSync("engine.js") || !fs.existsSync("progress.js")) {
+// Syntax-check inline JavaScript in every registered playable HTML build.
+for (const game of playable) {
+  const source = fs.readFileSync(game.entry, "utf8");
+  const scripts = [...source.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+  if (scripts.length === 0) throw new Error("Playable game has no inline script: " + game.entry);
+  for (let i = 0; i < scripts.length; i++) {
+    try { new Function(scripts[i][1]); }
+    catch (error) { throw new Error("JavaScript syntax error in " + game.entry + " inline script " + (i + 1) + ": " + error.message); }
+  }
+}
   throw new Error("Portal launcher, player, or shared engine missing");
 }
 const progress = fs.readFileSync("progress.js", "utf8");

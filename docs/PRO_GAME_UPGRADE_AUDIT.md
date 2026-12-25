@@ -320,3 +320,18 @@ Validation: Changes committed to main. CI and browser playtesting pending. These
 Commits: Portal Pairs `b1f4d9a`; Prism Path `2bb8709`; Quick Draw `0a1ce68`; Resource Rush `8a7748c`; Retro Invaders `dc1ce2f`.
 
 Validation: Source changes committed to main. CI and browser playtesting pending. Prism Path's routing rules are simplified, and Retro Invaders still needs balance/touch QA; no release-ready certification.
+
+
+## Batch 76–80 source review and gameplay improvements
+
+| Game | Finding | Change |
+|---|---|---|
+| Rhythm Rocket | Completed mission had no saved best-altitude record. | Persisted best altitude and show it on mission success. |
+| Robo Rampage | Touch movement could remain stuck after pointer cancel/leave or focus loss. | Added pointer leave/cancel releases and window-blur movement reset. |
+| Robot Rescue | A running adventure could continue behind a lost browser focus. | Pause/stop the run on focus loss with a clear restart prompt. |
+| Shadow Strike | Animation loop continued scheduling frames after the mission ended. | Stop the loop when inactive and release fire/control inputs on pointer cancel/leave and blur. |
+| Signal Siege | Successful network connection still allowed board changes. | Added win-state lock; start a new network to replay. |
+
+Commits: Rhythm Rocket `feabbe7`; Robo Rampage `e40cb0c`; Robot Rescue `6576fd5`; Shadow Strike `ba25f10`; Signal Siege `90755cf`.
+
+Validation: Source changes committed to main. CI and browser playtesting pending. Signal Siege's connectivity calculation is still simplified and should be tested against valid routes; mobile controls and collision balance also need browser QA. Not release-ready certified.

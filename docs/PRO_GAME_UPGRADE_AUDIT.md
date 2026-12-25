@@ -546,3 +546,22 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Lava Leap** (`d9ee584d48df1afe49b870931102394f71bd95cc`): persist best score when reaching the portal.
 - **Lost Temple** (`4120e5711a6155726321d16c049050414342d691`): persist/display best score after the 12-shot relic trial.
 - Static CI and browser/mobile playtesting pending for this batch.
+
+
+### Phase 2 — Next 15 game polish batch
+- **Lunar Loop**: saves score milestones for collected bonus stars (best-score save hook already present in source).
+- **Maze Runner**: displays and stores best score on maze escape (completion save hook already present in source).
+- **Mech Mayhem** (`970c4761ae4ed2a8f9cc8e74af51ef6381e7447f`): persistent best score and score/best display in mission-over retry overlay.
+- **Melody Match**: completion feedback includes saved best score (completion save hook already present in source).
+- **Meteor Miner**: run-over feedback includes score and best score (best-score persistence already present in source).
+- **Mind Maze**: completion saves score record and includes best score in solved message (save hook already present in source).
+- **Mini Dungeon** (`77d2cd660c56a23e95f5ddaa3fcd21397bfb8ca3`): saves a campaign result and reports best on dungeon completion.
+- **Mini Golf Galaxy** (`9dd697a63faef2d38be2de9e68dac667d8a398c8`): stores best score after 10-shot challenge completion.
+- **Mirror Match** (`54b246591363ad5ce6b06ecdc5d28dd8ebf72fe2`): persists solved-puzzle score and displays best.
+- **Moon Boots** (`634777e0a658e0ade2bc4f75657cba5159611a62`): saves score on final life loss.
+- **Mystic Forest** (`45d0e0f220d7fc6e037363616a5defcc59aacdc0`): uses safer setItem best-score persistence.
+- **Neon Drift**: game-over overlay already saves/displays best score in source.
+- **Ninja Neon** (`35d3d49a2f62ba068d60c2b307b98b1febca675e`): saves best score and shows score/best in game-over overlay.
+- **Nitro Rush**: game-over overlay already saves/displays best score in source.
+- **Number Nexus** (`cb64c15293104aae88bc94c4e397ed54b735c437`): saves solved-puzzle score and shows best.
+- Static CI and browser/mobile playtesting pending for this batch.

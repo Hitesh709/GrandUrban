@@ -485,3 +485,9 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 
 ### Phase 2 follow-up — Candy Canyon
 - **Candy Canyon** (`d5eb80069c07711820b508663b74a19bd8ec733e`): fixed restart behavior so a new run restarts the animation loop after game-over/level completion, added visible enemy-collision game-over messaging, and clarified controls, coin score, hazards and restart rules. Existing platform/coin/enemy/portal mechanics retained. Browser playtest pending.
+
+
+### Phase 2 follow-up — CI syntax recovery and Aqua Velocity
+- **Candy Canyon** (`77beb4365522a7ffcd3dec33a251fb416c9a600b`): corrected a missing callback closure introduced in the enemy game-over handling. Earlier Candy Canyon commits failed static QA with `SyntaxError: Unexpected token ')'`; this follow-up addresses that reported syntax blocker. CI rerun pending.
+- **Aqua Velocity** (`da48a05d7405a78ab4027725028c164ff35301aa`): obstacles and bubbles now spawn across the three depth lanes instead of being tied to the swimmer's current lane; collision/collection requires matching lane, making swim-depth changes a meaningful dodge/collection mechanic. CI pending.
+- Browser and touch playtesting remains outstanding.

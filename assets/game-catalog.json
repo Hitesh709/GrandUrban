@@ -43,41 +43,41 @@
     "id": 6,
     "title": "Pixel Rally",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/pixel-rally.html",
+    "description": "Retro rally steering, dirt-road hazards and flag pickups."
   },
   {
     "id": 7,
     "title": "Nitro Rush",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/nitro-rush.html",
+    "description": "Manage boost, speed through traffic, and control your heat."
   },
   {
     "id": 8,
     "title": "Desert Dash",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/desert-dash.html",
+    "description": "Desert-themed arcade run with jump/action controls and relic collection."
   },
   {
     "id": 9,
     "title": "Lunar Loop",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/lunar-loop.html",
+    "description": "Orbital survival theme with ring-switch action and star pickups."
   },
   {
     "id": 10,
     "title": "Aqua Velocity",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/aqua-velocity.html",
+    "description": "Underwater arcade challenge with lane movement, coral hazards and bubble pickups."
   },
   {
     "id": 11,

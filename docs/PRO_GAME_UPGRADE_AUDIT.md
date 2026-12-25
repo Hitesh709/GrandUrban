@@ -66,11 +66,11 @@ Gameplay/fun 20, visuals 15, controls 10, systems/completeness 15, AI/mechanics 
 - `games/hoop-hero.html` — source audited + finite 10-shot basketball challenge upgraded; playtest pending
 - `games/idle-planet.html` — source audited + tap energy and passive production loop upgraded; playtest pending
 - `games/jungle-jumper.html` — source audited + explicit jungle portal completion added; playtest pending
-- `games/kingdom-keeper.html` — queued for source audit
-- `games/laser-labyrinth.html` — queued for source audit
-- `games/laser-legends.html` — queued for source audit
-- `games/lava-leap.html` — queued for source audit
-- `games/lost-temple.html` — queued for source audit
+- `games/kingdom-keeper.html` — source reviewed + 12-turn kingdom resource survival loop added; playtest pending
+- `games/laser-labyrinth.html` — source reviewed + navigable tile maze, lives, walls and exit goal added; playtest pending
+- `games/laser-legends.html` — source reviewed + HP clamp, damage cooldown and pointer cancel/release handling fixed; playtest pending
+- `games/lava-leap.html` — source reviewed + lava-themed visible finish portal and stage-clear state added; playtest pending
+- `games/lost-temple.html` — source reviewed + finite 12-shot timing challenge and final result added; playtest pending
 - `games/lunar-loop.html` — queued for source audit
 - `games/maze-runner.html` — queued for source audit
 - `games/mech-mayhem.html` — queued for source audit
@@ -215,3 +215,18 @@ Validation: source commits completed; CI and browser playtests pending. Gem Pop 
 Commits: Hex Wars `c1da6c0`; Hexa Hive `ff2c2e4`; Hoop Hero `16c1fbe`; Idle Planet `b08e4b5`; Jungle Jumper `b617786`.
 
 Validation: source-level changes committed on main. Automated CI and browser playtests must still verify the updated scripts, input behavior, puzzle solvability, scoring balance, portal reachability, mobile interaction and restart edge cases. These changes are targeted upgrades, not a claim of production-ready game quality.
+
+
+## Batch 41–45 source review and gameplay upgrades
+
+| Game | Source finding | Change |
+|---|---|---|
+| Kingdom Keeper | Canvas was decorative and each tactical action only gave a random score bump; resource balance and survival objective were absent. | Added food/gold/defense resources, rotating trade/harvest/fortify choices by turn, occasional raids and a finite 12-turn kingdom survival outcome. |
+| Laser Labyrinth | Action button only incremented score; no maze movement, walls, laser hazards or exit existed. | Added a tile-grid maze with blocked cells, movement through action/arrows, life loss on walls, score and a visible exit goal. |
+| Laser Legends | Damage could repeatedly subtract HP on overlapping frames; controls could remain stuck on pointer cancel, and keyboard release reset all movement. | Clamped health to zero, added brief damage invulnerability, explicit pointer cancel/release handlers and independent fire-key release. |
+| Lava Leap | Platforming pickups/enemies worked but there was no clear endpoint or win state. | Added a visible finish portal and cleared-stage result; game-over handling now stops at zero lives. |
+| Lost Temple | Repeated actions accumulated score indefinitely with no challenge limit or final result. | Added a finite 12-shot timing trial, staged scoring tiers, attempt HUD and final score/restart state. |
+
+Commits: Kingdom Keeper `bdf1b50`; Laser Labyrinth `2380c23`; Laser Legends `848c3c6`; Lava Leap `2a08daa`; Lost Temple `e6c0aef`.
+
+Validation: source changes committed on main. Automated CI and browser playtests still required for maze routing/laser behavior, resource balance, jump reachability, shooter collision and damage cooldown, input edge cases, and challenge scoring. This is not a production-ready certification.

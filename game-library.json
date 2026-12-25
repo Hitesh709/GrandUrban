@@ -2,8 +2,8 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 27,
-  "uniquePlayableGames": 27,
+  "hostedCount": 28,
+  "uniquePlayableGames": 28,
   "notice": "25 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
@@ -275,6 +275,16 @@
       "thumbnail": "🌙",
       "status": "playable",
       "controls": "Arrow keys or WASD to move; collect 12 moon-fruits and avoid moths."
+    },
+    {
+      "id": "bubble-harbor",
+      "title": "Bubble Harbor",
+      "genre": "Underwater Collection / Survival",
+      "description": "Pilot a mini-sub through a glowing underwater harbor, collect ten pearl bubbles and avoid roaming jellyfish while protecting your oxygen.",
+      "entry": "games/bubble-harbor/index.html",
+      "thumbnail": "🫧",
+      "status": "playable",
+      "controls": "Arrow keys or WASD to steer; collect 10 pearls and dodge jellyfish."
     }
   ]
 }

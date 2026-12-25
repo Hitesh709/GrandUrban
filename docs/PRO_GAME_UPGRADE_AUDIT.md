@@ -350,3 +350,14 @@ Validation: Source changes committed to main. CI and browser playtesting pending
 Commits: Skate Street `9e191db`; Sky Temple `d3d223f`; Skyline Sprint `a452ca1`; Snake Nova `cd17f24`; Sound Sprint `b5170ba`.
 
 Validation: Source changes committed to main. CI and browser playtesting pending. No release-ready certification; jump/platform reachability, obstacle fairness, Snake Nova's full mechanic, touch controls, and sound-sprint collision behavior need playtests.
+
+
+## CI repair + gameplay gap closure (Dec 25, 2026)
+
+| Item | Finding | Change |
+|---|---|---|
+| Paddle Panic | CI caught missing semicolon between canvas fill and next draw statement. | Fixed syntax in commit `0eee24a`. |
+| Shadow Strike | CI caught malformed loop/draw closure; prior attempted patch did not resolve it. | Corrected frame draw and requestAnimationFrame scheduling in commit `60d69e5`. |
+| Snake Nova | Was only a click-driven score increment despite being described as snake gameplay. | Rebuilt as grid-based snake: arrow/WASD steering, food pickup and growth, wall/tail collision, lives, score, level pace, persistent best, restart, touch direction gesture. Commit `0455dc3`. |
+
+CI run #342 passed for the earlier Shadow Strike repair commit `3a139a5`; that was not the final loop fix. New runs #343 and #344 are queued for the latest commits. CI status not yet verified for these latest changes; browser gameplay/mobile testing still pending.

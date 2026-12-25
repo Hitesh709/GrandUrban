@@ -69,3 +69,8 @@ const playerPage = fs.readFileSync("play.html", "utf8");
 if (!playerPage.includes("grandurban-game-over") || !playerPage.includes('id="postgame"') || !playerPage.includes('id="next"')) {
   throw new Error("Post-game replay/next-game flow missing from player page");
 }
+
+const portal = fs.readFileSync("index.html", "utf8");
+for (const feature of ["hostedShelf", "hostedLiveCount", "data-genre", "genre-wall"]) {
+  if (!portal.includes(feature)) throw new Error("Landing page game discovery feature missing: " + feature);
+}

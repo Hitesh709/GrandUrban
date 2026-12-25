@@ -71,11 +71,11 @@ Gameplay/fun 20, visuals 15, controls 10, systems/completeness 15, AI/mechanics 
 - `games/laser-legends.html` — source reviewed + HP clamp, damage cooldown and pointer cancel/release handling fixed; playtest pending
 - `games/lava-leap.html` — source reviewed + lava-themed visible finish portal and stage-clear state added; playtest pending
 - `games/lost-temple.html` — source reviewed + finite 12-shot timing challenge and final result added; playtest pending
-- `games/lunar-loop.html` — queued for source audit
-- `games/maze-runner.html` — queued for source audit
-- `games/mech-mayhem.html` — queued for source audit
-- `games/melody-match.html` — queued for source audit
-- `games/meteor-miner.html` — queued for source audit
+- `games/lunar-loop.html` — source reviewed + collision/timeout game-over idempotence and HUD reset fix; playtest pending
+- `games/maze-runner.html` — source reviewed + malformed JS join syntax fixed, key/exit win-state and restart messaging added; playtest pending
+- `games/mech-mayhem.html` — source reviewed + enemy contact damage invulnerability, HP clamp and pointer cancel/release controls fixed; playtest pending
+- `games/melody-match.html` — source reviewed + mismatch timeout lock, reset timer cancellation, disabled matched tiles and win lock fixed; playtest pending
+- `games/meteor-miner.html` — source reviewed + actual clickable multi-hit meteor mining, ore rewards, levels and finite miss charges added; playtest pending
 - `games/mind-maze.html` — queued for source audit
 - `games/mini-dungeon.html` — queued for source audit
 - `games/mini-golf-galaxy.html` — queued for source audit
@@ -230,3 +230,18 @@ Validation: source-level changes committed on main. Automated CI and browser pla
 Commits: Kingdom Keeper `bdf1b50`; Laser Labyrinth `2380c23`; Laser Legends `848c3c6`; Lava Leap `2a08daa`; Lost Temple `e6c0aef`.
 
 Validation: source changes committed on main. Automated CI and browser playtests still required for maze routing/laser behavior, resource balance, jump reachability, shooter collision and damage cooldown, input edge cases, and challenge scoring. This is not a production-ready certification.
+
+
+## Batch 46–50 source review and gameplay upgrades
+
+| Game | Source finding | Change |
+|---|---|---|
+| Lunar Loop | Collision end handler could be invoked repeatedly in one item-filter pass, and timed run expiry did not declare a final result. | Made game-over idempotent, added finite run timeout result and reset HUD on restart. |
+| Maze Runner | Script had malformed `.join('')` closure causing a JavaScript syntax error; exit text did not lock game after win or reliably announce key collection. | Corrected syntax, added explicit key pickup/win states, wall feedback, move/key HUD and proper reset. |
+| Mech Mayhem | Enemy contact could drain multiple HP in successive frames; controls lacked pointer cancel/release handling, and any keyup cleared all movement. | Added temporary invulnerability, clamped health, safe game-over, pointer cancel/release handlers and independent keyboard control release. |
+| Melody Match | Mismatch timeout could fire after reset, matched tiles remained clickable, and solved board lacked a terminal lock. | Added timeout cancellation, input lock, matched tile disable and win state. |
+| Meteor Miner | Action/Space only awarded points without mining interaction or objective. | Added clickable rotating meteor targets, multi-hit rock extraction, ore scoring, cleared-field level progression and limited miss charges. |
+
+Commits: Lunar Loop `4126ea1`; Maze Runner `8138092`; Mech Mayhem `3102887`; Melody Match `0cb97c6`; Meteor Miner `403acaf`.
+
+Validation: changes committed to main after source review. CI and browser playtesting remain required, especially maze route/key reachability, orbital collision timing, shooter damage/input behavior, memory-game delayed state transitions, and pointer-target accuracy on scaled canvases. No release-ready claim is made.

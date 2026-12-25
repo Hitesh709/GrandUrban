@@ -11,9 +11,9 @@
     "id": 2,
     "title": "Neon Drift",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/neon-drift.html",
+    "description": "Steer a neon racer, dodge barriers, collect glowing boost orbs, and survive as the track speeds up."
   },
   {
     "id": 3,

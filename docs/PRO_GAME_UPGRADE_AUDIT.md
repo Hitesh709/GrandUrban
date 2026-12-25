@@ -588,3 +588,13 @@ Confirmed code fixes:
 - **Candy Canyon** (`dc62b1144cb9aa75fe3ff8d23b12096b050a22c2`) and **Cloud Climber** (`44336df1bd5fcd17b171e70bfcf160c725a4dd08`): clear held movement keys and stop the game loop on browser focus loss.
 
 This batch was a targeted source audit; only the five listed games received code changes. Other catalog games in this 25-game range were inspected but not rewritten where no clear low-risk defect was identified. Browser/mobile playtesting remains outstanding.
+
+
+### Phase 4 — 25-game source reliability audit (games 26–50)
+Reviewed games 26–50: Drum Dash, Echo Keys, Final Orbit, Flipper Frenzy, Frostbound, Fruit Frenzy, Gem Pop, Goal Rush, Gravity Breaker, Grid Commander, Hex Wars, Hexa Hive, Hoop Hero, Idle Planet, Jungle Jumper, Kingdom Keeper, Laser Labyrinth, Laser Legends, Lava Leap, Lost Temple, Lunar Loop, Maze Runner, Mech Mayhem, Melody Match, and Meteor Miner.
+
+Confirmed code fixes:
+- **Hoop Hero** (`205885045cb425dda72c4a86ed83a463a566e8ee`): fixed a runtime ReferenceError where the first successful basket attempted to update undeclared `best`; now safely loads/persists the record and exposes a Best score field.
+- **Echo Keys** (`d545dc0382f915f3cb18151695505784fe312245`): added the promised C/D/E/G keyboard note input and clears the previous melody interval when restarting, preventing an old sequence timer from continuing into the new round.
+
+Other source-level issues flagged for follow-up: several canvas games use generic one-button action controls despite help text describing movement/maze/flipper behavior; some need a more faithful input/gameplay implementation and further run-state auditing. This pass made only two targeted fixes, not a broad gameplay redesign. Browser/mobile playtesting remains outstanding.

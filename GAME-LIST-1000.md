@@ -198,6 +198,15 @@
 - **0186. The Museum of Future Objects** — Identify artifacts sent backward from possible futures. **Signature mechanic:** Test function and provenance; choosing which objects to display influences which future timeline becomes real. (ID: gu-0186)
 - **0187. The Wind-Up Whale** — Guide a wind-up whale through an ocean of clockwork currents. **Signature mechanic:** Wind reserve, fin timing, and pressure gears determine movement; collect lost springs to reach the whale's migration goal. (ID: gu-0187)
 
+
+- **0188. The Clockwork Coral Doctor** — Repair a reef of mechanical coral whose valves control local currents and oxygen. **Signature mechanic:** Diagnose each reef section by reading pressure gauges and marine life; repair order determines whether the ecosystem recovers. (ID: gu-0188)
+- **0189. The Traveling Shadow Circus** — Move a troupe of living shadows between towns and perform stories on walls. **Signature mechanic:** Shape, light angle, and audience position change characters; solve stage puzzles by casting the right shadow scene. (ID: gu-0189)
+- **0190. The Seedling Space Elevator** — Grow a living tower that carries supplies from a planet's surface to orbit. **Signature mechanic:** Branch structure and nutrient flow determine tensile strength; balance growth, payload, and storms to reach the launch window. (ID: gu-0190)
+- **0191. The Library of Lost Sounds** — Recover sound recordings from rooms that remember only one noise at a time. **Signature mechanic:** Layer acoustic clues and use resonant objects to reconstruct vanished events; each playback overwrites a room's memory. (ID: gu-0191)
+- **0192. The River Delta Cartographer** — Keep a delta's channels navigable as tides and sediment reshape the land. **Signature mechanic:** Place measurement stakes and dredge selectively; every channel intervention redirects wildlife, boats, and future sediment. (ID: gu-0192)
+- **0193. The Tiny Planet's Court** — Resolve disputes among miniature civilizations living on a rotating asteroid. **Signature mechanic:** Hear testimony from settlements with different day cycles; laws alter gravity infrastructure, resources, and migration. (ID: gu-0193)
+- **0194. The Aurora Loom** — Weave an aurora into patterns that power a polar research network. **Signature mechanic:** Control magnetic coils and solar particles to steer color bands; each pattern energizes different stations and reveals signals. (ID: gu-0194)
+
 ## Expansion policy
 
 This catalog now contains 194 individually written concepts across two curated batches. It is a design backlog, not 1,000 completed or playable games. Continue adding concepts in reviewed batches, checking titles, objectives, and signature mechanics for duplicates before implementation.

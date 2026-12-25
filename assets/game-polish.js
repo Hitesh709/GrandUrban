@@ -15,5 +15,12 @@ h1{letter-spacing:-.03em;text-shadow:0 0 20px #67e8f933}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 `;document.head.appendChild(style);
 document.querySelectorAll('canvas').forEach(c=>{c.setAttribute('aria-label',c.getAttribute('aria-label')||'GrandUrban game canvas');});
-const hud=document.createElement('div');hud.className='gu-upgrade';hud.innerHTML='<span>🎮 <strong>GrandUrban</strong> Arcade</span><span>✨ Enhanced visual polish</span><span>📱 Mobile-friendly controls</span>';const first=document.querySelector('canvas');if(first&&first.parentElement)first.parentElement.insertBefore(hud,first);
+const hud=document.createElement('div');hud.className='gu-upgrade';hud.innerHTML='<span>🎮 <strong>GrandUrban</strong> Arcade</span><span>✨ Enhanced visual polish</span><span>📱 Mobile-friendly controls</span>';// Optional synthesized arcade sound feedback with mute toggle.
+let guSound=true,guAudio=null;try{guSound=localStorage.getItem('guSound')!=='off'}catch{}
+const guSoundBtn=document.createElement('button');guSoundBtn.type='button';guSoundBtn.textContent=guSound?'🔊 Sound ON':'🔇 Sound OFF';guSoundBtn.setAttribute('aria-pressed',String(guSound));guSoundBtn.style.cssText='margin:0 0 12px;padding:9px 12px;border-radius:10px;background:#152640;color:#dff8ff;border:1px solid #365578;font-weight:700;cursor:pointer';
+const guCanvas=document.querySelector('canvas');if(guCanvas&&guCanvas.parentElement)guCanvas.parentElement.insertBefore(guSoundBtn,guCanvas);
+function guBlip(freq){if(!guSound)return;try{guAudio=guAudio||new(window.AudioContext||window.webkitAudioContext)();if(guAudio.state==='suspended')guAudio.resume();const o=guAudio.createOscillator(),g=guAudio.createGain();o.type='sine';o.frequency.value=freq||440;g.gain.setValueAtTime(.04,guAudio.currentTime);g.gain.exponentialRampToValueAtTime(.001,guAudio.currentTime+.09);o.connect(g);g.connect(guAudio.destination);o.start();o.stop(guAudio.currentTime+.1)}catch{}}
+guSoundBtn.addEventListener('click',()=>{guSound=!guSound;guSoundBtn.textContent=guSound?'🔊 Sound ON':'🔇 Sound OFF';guSoundBtn.setAttribute('aria-pressed',String(guSound));try{localStorage.setItem('guSound',guSound?'on':'off')}catch{}if(guSound)guBlip(620)});
+document.querySelectorAll('button').forEach(b=>{if(b!==guSoundBtn)b.addEventListener('click',()=>guBlip(380+Math.random()*360),{passive:true})});
+const first=document.querySelector('canvas');if(first&&first.parentElement)first.parentElement.insertBefore(hud,first);
 })();

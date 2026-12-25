@@ -31,7 +31,7 @@ if (manifest.hostedCount !== playable.length) {
 if (manifest.uniquePlayableGames !== playable.length) {
   throw new Error(`uniquePlayableGames ${manifest.uniquePlayableGames} does not match playable entries ${playable.length}`);
 }
-if (!fs.existsSync("index.html") || !fs.existsSync("play.html") || !fs.existsSync("engine.js")) {
+if (!fs.existsSync("index.html") || !fs.existsSync("play.html") || !fs.existsSync("engine.js") || !fs.existsSync("progress.js")) {
   throw new Error("Portal launcher, player, or shared engine missing");
 }
-console.log(`GrandUrban validation passed: ${ids.size} unique manifest IDs, ${playable.length} playable games, all entry files exist.`);
+const progress = fs.readFileSync("progress.js", "utf8");\nfor (const api of ["getProfile", "setName", "getScore", "submitScore", "getLeaderboard", "unlock", "getAchievements"]) {\n  if (!progress.includes(api)) throw new Error("Player progress API missing method: " + api);\n}\nconst launcher = fs.readFileSync("play.html", "utf8");\nif (!launcher.includes("progress.js") || !launcher.includes("GrandUrbanProgress")) throw new Error("Game launcher does not load player progression API");\nconsole.log(`GrandUrban validation passed: ${ids.size} unique IDs, ${playable.length} playable entries, all files and progress API present.`);

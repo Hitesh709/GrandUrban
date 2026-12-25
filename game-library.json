@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 45,
-  "uniquePlayableGames": 45,
-  "notice": "45 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 55,
+  "uniquePlayableGames": 55,
+  "notice": "55 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -455,6 +455,106 @@
       "thumbnail": "✉️",
       "status": "playable",
       "controls": "Arrow keys select chute; Space sends letter; R restarts"
+    },
+    {
+      "id": "neon-drift-circuit",
+      "title": "Neon Drift Circuit",
+      "genre": "Top-Down Racing / Drift",
+      "description": "Race a glowing circuit, chain precise drifts for boost, collect energy gates, and beat the lap timer while avoiding track barriers.",
+      "entry": "games/neon-drift-circuit/index.html",
+      "thumbnail": "🏁",
+      "status": "playable",
+      "controls": "Arrows/WASD steer; Space handbrake; R restart; P pause"
+    },
+    {
+      "id": "bastion-of-bloom",
+      "title": "Bastion of Bloom",
+      "genre": "Garden Tower Defense",
+      "description": "Defend a living garden from thorn swarms by planting slow, splash, and piercing defenders, earning dew to upgrade your strategy through escalating waves.",
+      "entry": "games/bastion-of-bloom/index.html",
+      "thumbnail": "🌱",
+      "status": "playable",
+      "controls": "Click/tap plot to plant or upgrade; Space start wave; P pause"
+    },
+    {
+      "id": "starship-salvager",
+      "title": "Starship Salvager",
+      "genre": "Space Action / Loot Survival",
+      "description": "Pilot a nimble salvage ship, tractor in wreck fragments, blast hostile drones, manage shields, and survive increasingly dense asteroid waves.",
+      "entry": "games/starship-salvager/index.html",
+      "thumbnail": "🚀",
+      "status": "playable",
+      "controls": "WASD/arrows fly; mouse aim; click/Space fire; Shift boost; P pause"
+    },
+    {
+      "id": "runestone-rhythm",
+      "title": "Runestone Rhythm",
+      "genre": "Rhythm / Timing",
+      "description": "Strike four rune lanes in sync with a pulsing soundtrack-like beat, build streaks and multipliers, and keep your harmony meter alive through tempo changes.",
+      "entry": "games/runestone-rhythm/index.html",
+      "thumbnail": "🎵",
+      "status": "playable",
+      "controls": "D/F/J/K lanes; Enter start; P pause; R restart"
+    },
+    {
+      "id": "glacier-rescue",
+      "title": "Glacier Rescue",
+      "genre": "Physics Platform / Rescue",
+      "description": "Traverse fragile ice shelves, leap crevasses, gather rescue flares, and reach stranded climbers while managing slippery momentum and a changing blizzard.",
+      "entry": "games/glacier-rescue/index.html",
+      "thumbnail": "🧊",
+      "status": "playable",
+      "controls": "Arrows/A-D move; Space jump; collect flares; R restart"
+    },
+    {
+      "id": "alchemy-lab-2048",
+      "title": "Alchemy Lab 2048",
+      "genre": "Merge / Strategy Puzzle",
+      "description": "Slide elemental tiles to merge matching reagents, discover higher-tier compounds, and reach the Philosopher's Spark while avoiding a crowded board.",
+      "entry": "games/alchemy-lab-2048/index.html",
+      "thumbnail": "🧪",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or swipe; R new board"
+    },
+    {
+      "id": "phantom-library",
+      "title": "Phantom Library",
+      "genre": "Stealth / Light Puzzle",
+      "description": "Sneak through a haunted library, collect three lost pages, manipulate lantern pools to distract phantoms, and unlock the exit before your candle expires.",
+      "entry": "games/phantom-library/index.html",
+      "thumbnail": "📚",
+      "status": "playable",
+      "controls": "Arrows/WASD move; Space throws a light decoy; R restart"
+    },
+    {
+      "id": "reef-ranger",
+      "title": "Reef Ranger",
+      "genre": "Underwater Exploration / Action",
+      "description": "Explore a living coral reef, tag invasive creatures with a sonar pulse, collect research pearls, and protect your oxygen reserve while avoiding predators.",
+      "entry": "games/reef-ranger/index.html",
+      "thumbnail": "🐠",
+      "status": "playable",
+      "controls": "Arrows/WASD swim; Space sonar; collect pearls; P pause"
+    },
+    {
+      "id": "mech-mayhem-arena",
+      "title": "Mech Mayhem Arena",
+      "genre": "Twin-Stick Arena Combat",
+      "description": "Pilot a compact mech in an arena, aim and fire at hostile bots, dash through danger, collect repair and ammo drops, and clear successive enemy waves.",
+      "entry": "games/mech-mayhem-arena/index.html",
+      "thumbnail": "🤖",
+      "status": "playable",
+      "controls": "WASD move; mouse aim/click fire; Shift dash; R restart"
+    },
+    {
+      "id": "tidal-treasure",
+      "title": "Tidal Treasure",
+      "genre": "Ocean Timing / Collection",
+      "description": "Dive between shifting currents to gather buried treasure, use air pockets to refill breath, and escape before the tide closes the route.",
+      "entry": "games/tidal-treasure/index.html",
+      "thumbnail": "🌊",
+      "status": "playable",
+      "controls": "Arrows/WASD swim; collect 8 treasures and air bubbles; R restart"
     }
   ]
 }

@@ -361,3 +361,14 @@ Validation: Source changes committed to main. CI and browser playtesting pending
 | Snake Nova | Was only a click-driven score increment despite being described as snake gameplay. | Rebuilt as grid-based snake: arrow/WASD steering, food pickup and growth, wall/tail collision, lives, score, level pace, persistent best, restart, touch direction gesture. Commit `0455dc3`. |
 
 CI run #342 passed for the earlier Shadow Strike repair commit `3a139a5`; that was not the final loop fix. New runs #343 and #344 are queued for the latest commits. CI status not yet verified for these latest changes; browser gameplay/mobile testing still pending.
+
+
+## Alphabetical gameplay batch 86–90 (Dec 25, 2026)
+
+- Stack Master (`abad8f3`): random click-score replaced with a moving-block overlap/timing tower stack, alignment score, tower growth, level goals and increasing speed.
+- Star Catcher (`a7f2018`): removed passive score-per-frame farming; score comes from catching stars, meteors deduct lives, best score persists, and restart clears its timer.
+- Star Defender (`dea17c7`): drones that pass the lower defense line now damage energy; loop schedules another frame only while active, so game-over no longer spins a perpetual RAF loop.
+- Street Racer X (`32a105d`): added spendable nitro boost, accessible via button or Space; boost consumes collected nitro and accelerates obstacles temporarily.
+- Subzero Station (`5b02343`): loop generation token prevents old animation loops from continuing after restart.
+
+Source updates committed. CI and browser playtests are pending; this batch has not yet been marked CI-passed or browser-verified.

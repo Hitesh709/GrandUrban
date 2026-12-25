@@ -38,6 +38,16 @@ for (const name of files) {
   if (!/<script(?:\s|>)/i.test(html)) warnings.push(`No script element found: games/${name}`);
   else scripts++;
 
+  // Validate inline JavaScript syntax using Node's parser (no browser globals executed).
+  for (const [index, match] of [...html.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi)].entries()) {
+    if (/\\bsrc\\s*=/i.test(match[1]) || !match[2].trim()) continue;
+    const jsPath = path.join(syntaxTempDir, `${name.replace(/[^a-z0-9_-]/gi, '_')}-${index}.js`);
+    fs.writeFileSync(jsPath, match[2]);
+    const parsed = spawnSync(process.execPath, ['--check', jsPath], { encoding: 'utf8' });
+    inlineScriptsChecked++;
+    if (parsed.status !== 0) errors.push(`JavaScript syntax error in games/${name} inline script ${index + 1}: ${(parsed.stderr || parsed.stdout).trim()}`);
+  }
+
   const ids = [...html.matchAll(/\bid=["']([^"']+)["']/gi)].map(match => match[1]);
   const seen = new Set();
   for (const id of ids) {

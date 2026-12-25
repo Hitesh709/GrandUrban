@@ -473,3 +473,7 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Paddle Panic** (`3f698394e0b46c433aefedabed1c1424b5b20838`): replaced score-farming action with paddle movement; added a populated 33-brick field, collision/destruction scoring, level-clear reset with increased ball speed, and documented controls/objectives. CI run 51824582089 was queued at documentation time.
 - **Gem Pop** (`cf692a937fd72149943bd77406bd44dfa8d7c929`): corrected the misleading match-3 instructions/title to describe its actual falling-gem basket catcher, updated controls and scoring/life rules, and changed item updates to reverse-index iteration to avoid skipped collisions when removing multiple drops. Workflow status still needs confirmation.
 - Browser/mobile gameplay testing remains outstanding; source edits and CI checks are not equivalent to full playtesting.
+
+
+### Phase 2 follow-up — Baseball Blast
+- **Baseball Blast** (`523b21f69a30d02e54d0a739038008f357b77af4`): removed random hit/run outcome selection; hit quality and runs now map deterministically to swing timing. Updated the game explanation. Three-out inning and persistent best-score behavior remain. Browser playtest pending.

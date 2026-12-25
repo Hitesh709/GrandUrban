@@ -723,80 +723,80 @@
     "id": 91,
     "title": "Quick Draw",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/quick-draw.html",
+    "description": "Click targets as they appear before the timer runs out; build a fast-aim score streak."
   },
   {
     "id": 92,
     "title": "Meteor Miner",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/meteor-miner.html",
+    "description": "Pilot a mining ship, dodge drifting meteors, and collect glowing ore for points."
   },
   {
     "id": 93,
     "title": "Flipper Frenzy",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/flipper-frenzy.html",
+    "description": "Use left and right flippers to keep the pinball in play and hit scoring bumpers."
   },
   {
     "id": 94,
     "title": "Paddle Panic",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/paddle-panic.html",
+    "description": "Move your paddle to bounce the ball, break blocks, and keep it from falling."
   },
   {
     "id": 95,
     "title": "Snake Nova",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/snake-nova.html",
+    "description": "Guide a growing neon snake to food while avoiding walls and your own tail."
   },
   {
     "id": 96,
     "title": "Retro Invaders",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/retro-invaders.html",
+    "description": "Slide your defender and fire at descending alien waves before they reach the ground."
   },
   {
     "id": 97,
     "title": "Bouncer 3000",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/bouncer-3000.html",
+    "description": "Bounce between platforms, collect stars, and avoid falling into the arcade void."
   },
   {
     "id": 98,
     "title": "Laser Labyrinth",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/laser-labyrinth.html",
+    "description": "Navigate a maze while steering around rotating laser barriers and reaching the exit."
   },
   {
     "id": 99,
     "title": "Coin Cascade",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/coin-cascade.html",
+    "description": "Catch falling coins while avoiding hazards; earn bonus points for consecutive catches."
   },
   {
     "id": 100,
     "title": "Final Orbit",
     "category": "Arcade",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/final-orbit.html",
+    "description": "Orbit a tiny planet, switch lanes to evade obstacles, and survive for a high score."
   }
 ]

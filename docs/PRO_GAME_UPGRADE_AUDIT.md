@@ -134,3 +134,25 @@ Gameplay/fun 20, visuals 15, controls 10, systems/completeness 15, AI/mechanics 
 
 ## Next batch
 Review games 11–20 (Cafe Dash through Crystal Caverns), identify critical mechanics and system gaps, implement targeted repairs, and validate with static checks plus browser testing where available. Report any untested areas honestly.
+
+
+## Batch 11–20 source audit (games 11–20)
+
+| Game | Source-level findings | Action/status |
+|---|---|---|
+| Cafe Dash | Serving removes queue head regardless of order match; orders auto-spawn and score is flat, while the patience bar is only a simple countdown. | Existing earlier order-queue / patience improvements noted; full order matching and playtest remain pending. |
+| Candy Canyon | Platformer with generated repeating platform/coin/hazard pattern; no authored level finish or campaign; collision is rectangle-based and camera follows player. | Earlier persistent best-score addition exists; source review confirms core loop, not complete commercial progression. |
+| Castle Quest | Near-identical platformer logic and layout to Candy Canyon with theme color differences; weak game-specific identity and no quest/story objective. | Earlier best-score persistence exists; needs distinct castle mechanics/level design. |
+| Circuit Courier | Lane-switch dodge game; fast obstacle collision was improved earlier. Space/action and pause/restart; only score-based difficulty, no delivery objective or collectible mission chain. | Earlier fast-falling collision patch; static source reviewed, live playtest pending. |
+| Cloud Climber | Repeating platform/coin/roaming hazard structure closely resembles Candy Canyon/Castle Quest; generic generated course and no summit/end condition. | Earlier best-score persistence; should gain vertical climb objective and distinct platform behavior. |
+| Coin Cascade | Catch coins and dodge falling hazards; movement, score, lives and escalating spawn rate exist. Best is saved, but no best HUD, combo tracking or clear level/finish loop. | Earlier stub replacement with playable catch/dodge loop; source review confirms core mechanic. |
+| Color Circuit | Puzzle creates random starting board and target, but target was hidden; players had no visible reference to match except hint. | **Fixed:** visible target pattern added with accessible visual reference. |
+| Color Clash | 30-second reaction game with target color, scoring/streak and wrong-answer reset. Basic timer loop works; no high-score persistence, tutorial or difficulty progression. | Source reviewed; improvement candidates recorded, not modified this batch. |
+| Cosmic Blaster | Canvas survival with movement, collision, pickups, lives and action clearing nearby enemies; action is unlimited and can repeatedly wipe threats without cooldown/ammo. No persistent best. | Source reviewed; combat balance and input cooldown remain upgrade candidates. |
+| Cricket Smash | Previously just random scoring on nine buttons with no ball/over/wicket/innings rules. | **Fixed:** six-ball innings, three-wicket cap, shot choice, run outcomes, wicket tracking and best-score persistence. |
+
+### Batch 11–20 implementation evidence
+- Color Circuit target pattern UI: commit `03b449537c55cf1cd64487f69d345859c35236ee`.
+- Cricket Smash six-ball innings / wickets / best score: commit `15f2cf511516e0b1555dea01784dcaeecc4d4013`.
+- These are source changes committed on `main`; browser gameplay validation and scoring balance tests remain pending.
+- Remaining games in this batch are audited at source level but not fully upgraded. Do not mark the batch complete as a professional transformation.

@@ -563,81 +563,81 @@
     "id": 71,
     "title": "Tower Tactics",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/tower-tactics.html",
+    "description": "Build towers along the winding path and stop waves of enemies before they reach your base."
   },
   {
     "id": 72,
     "title": "Grid Commander",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/grid-commander.html",
+    "description": "Move your commander across a tactical grid, capture supply tiles, and reach the goal with limited moves."
   },
   {
     "id": 73,
     "title": "Kingdom Keeper",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/kingdom-keeper.html",
+    "description": "Balance food, gold, and defense choices to keep your small kingdom thriving through turns."
   },
   {
     "id": 74,
     "title": "Pocket Chess",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/pocket-chess.html",
+    "description": "Solve bite-sized chess puzzles by finding the best move against a simple tactical setup."
   },
   {
     "id": 75,
     "title": "Hex Wars",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/hex-wars.html",
+    "description": "Claim hex tiles, expand your territory, and outscore a rival in a compact turn-based map."
   },
   {
     "id": 76,
     "title": "Orbital Outpost",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/orbital-outpost.html",
+    "description": "Place modules around your outpost, manage energy, and survive increasing space threats."
   },
   {
     "id": 77,
     "title": "Signal Siege",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/signal-siege.html",
+    "description": "Route signals through a network to power defenses and protect your command node."
   },
   {
     "id": 78,
     "title": "Mini Dungeon",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/mini-dungeon.html",
+    "description": "Plan your route through dungeon rooms, collect keys, and choose when to fight or retreat."
   },
   {
     "id": 79,
     "title": "Resource Rush",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/resource-rush.html",
+    "description": "Gather wood, stone, and food in timed turns to meet a settlement building target."
   },
   {
     "id": 80,
     "title": "Battle Bots Arena",
     "category": "Strategy",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/battle-bots-arena.html",
+    "description": "Pick bot upgrades and tactical moves to outmaneuver opponents in arena rounds."
   },
   {
     "id": 81,

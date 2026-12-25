@@ -1,0 +1,136 @@
+# GrandUrban Arcade — Professional Game Upgrade Audit
+
+Audit baseline: `main`, 2026-12-25. Repository currently contains **105 HTML game files** under `games/`, not 100. This inventory is the complete roster; detailed source audits are tracked in batches. Filename presence is not proof of playability.
+
+## Audit rubric
+Gameplay/fun 20, visuals 15, controls 10, systems/completeness 15, AI/mechanics 10, audio 5, performance 10, stability 10, UX/accessibility/polish 5. Scores remain provisional until source review and playtesting; no 90+ score without evidence.
+
+## First source-review batch (10)
+| Game | Core loop seen in source | Findings / risk | Status |
+|---|---|---|---|
+| Aqua Velocity | Depth-lane dodge and collect | Simple canvas; random lane assignment can mismatch obstacle coordinates; controls exist, no sound/settings/mission progression. | Source reviewed; playtest pending |
+| Asteroid Ace | Space survival shooter | Ship movement/shooting/enemies/health exist; only one enemy type, no energy pickups despite copy; limited progression and no audio/settings. | Source reviewed; playtest pending |
+| Baseball Blast | Timing batting | Timing/runs/outs work at source level; outcomes are random bands, no actual inning/frame baseball rules, pitch variety or audio. | Source reviewed; playtest pending |
+| Bass Bounce | Rhythm/platform action | Button advances fixed platform loop; no beat clock/audio/timed landing; lives fall by combo count, not misses. | Major gameplay gap |
+| Battle Bots Arena | Turn-based combat | Attack/guard/repair/upgrade exist; enemy may retaliate even after lethal player attack; repair/upgrade can avoid enemy turn. No campaign or enemy variety. | Combat-flow defect/gap |
+| Beat Drop | Pulse-tapping score | Sine-wave pulse threshold, not track/beat-map rhythm; no fail/progression threshold or soundtrack. | Major rhythm-system gap |
+| Block Shift | Binary tile pattern | Random target pattern and independent tile flips make it a pattern matching task, not shifting blocks; no puzzle progression/timer/persistence. | Mechanics/identity gap |
+| Bouncer 3000 | Paddle and ball | Paddle/walls bounce ball; drawn brick rows have no collision or destruction, so expected brick-breaker goal is missing. No win state/best record. | Major gameplay gap |
+| Bowling Boss | Aim/timing bowling | Pin count based on marker proximity, not ball simulation; scoring is not bowling frame scoring; round handling needs tests. | Scoring/system gap |
+| Bubble Burst | Bubble popping | Click hit detection/score progression exist; no matching cluster or projectile mechanic despite description; action button pops first bubble, bypassing aim. | Feature/description mismatch |
+
+## Shared first-pass observations
+- Reviewed games are standalone HTML with inline JavaScript/canvas or DOM; no engine/package build shown in these files.
+- Some pages reference `/assets/game-polish.js`; its presence and behavior need a separate shared-asset audit.
+- HUDs and buttons exist but do not prove features are complete or functional.
+- Source inspection is not browser playtesting, profiling, accessibility validation, controller testing, or audio verification.
+
+## Full repository inventory (105)
+- `games/aqua-velocity.html` — queued for source audit
+- `games/asteroid-ace.html` — queued for source audit
+- `games/baseball-blast.html` — queued for source audit
+- `games/bass-bounce.html` — queued for source audit
+- `games/battle-bots-arena.html` — queued for source audit
+- `games/beat-drop.html` — queued for source audit
+- `games/block-shift.html` — queued for source audit
+- `games/bouncer-3000.html` — queued for source audit
+- `games/bowling-boss.html` — queued for source audit
+- `games/bubble-burst.html` — queued for source audit
+- `games/cafe-dash.html` — queued for source audit
+- `games/candy-canyon.html` — queued for source audit
+- `games/castle-quest.html` — queued for source audit
+- `games/circuit-courier.html` — queued for source audit
+- `games/cloud-climber.html` — queued for source audit
+- `games/coin-cascade.html` — queued for source audit
+- `games/color-circuit.html` — queued for source audit
+- `games/color-clash.html` — queued for source audit
+- `games/cosmic-blaster.html` — queued for source audit
+- `games/cricket-smash.html` — queued for source audit
+- `games/crystal-caverns.html` — queued for source audit
+- `games/dance-lights.html` — queued for source audit
+- `games/deep-sea-dive.html` — queued for source audit
+- `games/desert-dash.html` — queued for source audit
+- `games/dragon-flight.html` — queued for source audit
+- `games/drum-dash.html` — queued for source audit
+- `games/echo-keys.html` — queued for source audit
+- `games/final-orbit.html` — queued for source audit
+- `games/flipper-frenzy.html` — queued for source audit
+- `games/frostbound.html` — queued for source audit
+- `games/fruit-frenzy.html` — queued for source audit
+- `games/gem-pop.html` — queued for source audit
+- `games/goal-rush.html` — queued for source audit
+- `games/gravity-breaker.html` — queued for source audit
+- `games/grid-commander.html` — queued for source audit
+- `games/hex-wars.html` — queued for source audit
+- `games/hexa-hive.html` — queued for source audit
+- `games/hoop-hero.html` — queued for source audit
+- `games/idle-planet.html` — queued for source audit
+- `games/jungle-jumper.html` — queued for source audit
+- `games/kingdom-keeper.html` — queued for source audit
+- `games/laser-labyrinth.html` — queued for source audit
+- `games/laser-legends.html` — queued for source audit
+- `games/lava-leap.html` — queued for source audit
+- `games/lost-temple.html` — queued for source audit
+- `games/lunar-loop.html` — queued for source audit
+- `games/maze-runner.html` — queued for source audit
+- `games/mech-mayhem.html` — queued for source audit
+- `games/melody-match.html` — queued for source audit
+- `games/meteor-miner.html` — queued for source audit
+- `games/mind-maze.html` — queued for source audit
+- `games/mini-dungeon.html` — queued for source audit
+- `games/mini-golf-galaxy.html` — queued for source audit
+- `games/mirror-match.html` — queued for source audit
+- `games/moon-boots.html` — queued for source audit
+- `games/mystic-forest.html` — queued for source audit
+- `games/neon-drift.html` — queued for source audit
+- `games/ninja-neon.html` — queued for source audit
+- `games/nitro-rush.html` — queued for source audit
+- `games/number-nexus.html` — queued for source audit
+- `games/one-more-turn.html` — queued for source audit
+- `games/orbital-outpost.html` — queued for source audit
+- `games/paddle-panic.html` — queued for source audit
+- `games/paper-plane.html` — queued for source audit
+- `games/penalty-pro.html` — queued for source audit
+- `games/pixel-parkour.html` — queued for source audit
+- `games/pixel-rally.html` — queued for source audit
+- `games/pocket-chess.html` — queued for source audit
+- `games/pocket-farm.html` — queued for source audit
+- `games/polar-expedition.html` — queued for source audit
+- `games/portal-pairs.html` — queued for source audit
+- `games/prism-path.html` — queued for source audit
+- `games/quick-draw.html` — queued for source audit
+- `games/resource-rush.html` — queued for source audit
+- `games/retro-invaders.html` — queued for source audit
+- `games/rhythm-rocket.html` — queued for source audit
+- `games/robo-rampage.html` — queued for source audit
+- `games/robot-rescue.html` — queued for source audit
+- `games/shadow-strike.html` — queued for source audit
+- `games/signal-siege.html` — queued for source audit
+- `games/skate-street.html` — queued for source audit
+- `games/sky-temple.html` — queued for source audit
+- `games/skyline-sprint.html` — queued for source audit
+- `games/snake-nova.html` — queued for source audit
+- `games/sound-sprint.html` — queued for source audit
+- `games/stack-master.html` — queued for source audit
+- `games/star-catcher.html` — queued for source audit
+- `games/star-defender.html` — queued for source audit
+- `games/street-racer-x.html` — queued for source audit
+- `games/subzero-station.html` — queued for source audit
+- `games/switch-storm.html` — queued for source audit
+- `games/synth-runner.html` — queued for source audit
+- `games/tap-titan.html` — queued for source audit
+- `games/tempo-twins.html` — queued for source audit
+- `games/tennis-blitz.html` — queued for source audit
+- `games/tile-tactician.html` — queued for source audit
+- `games/time-traveler.html` — queued for source audit
+- `games/tiny-titan.html` — queued for source audit
+- `games/tower-stack.html` — queued for source audit
+- `games/tower-tactics.html` — queued for source audit
+- `games/treasure-trail.html` — queued for source audit
+- `games/turbo-tunnel.html` — queued for source audit
+- `games/volcano-escape.html` — queued for source audit
+- `games/volley-vortex.html` — queued for source audit
+- `games/word-wizard.html` — queued for source audit
+
+## Next batch
+Review games 11–20 (Cafe Dash through Crystal Caverns), identify critical mechanics and system gaps, implement targeted repairs, and validate with static checks plus browser testing where available. Report any untested areas honestly.

@@ -87,7 +87,7 @@ if (!neonRush.includes("Dramatic boost trails") || !neonRush.includes("Animated 
   throw new Error("Neon Rush visual upgrade hooks missing");
 }
 
-if (!neonRush.includes("Premium neon city backdrop") || !neonRush.includes("Reflective asphalt") || !neonRush.includes("Parallax skyline") || !neonRush.includes("createRadialGradient")) {
+if (!neonRush.includes("Premium neon city backdrop") || !neonRush.includes("Perspective shoulders and reflective asphalt") || !neonRush.includes("layered twilight sky") || !neonRush.includes("createRadialGradient")) {
   throw new Error("Neon Rush premium cityscape graphics missing");
 }
 

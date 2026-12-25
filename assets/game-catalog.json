@@ -283,41 +283,41 @@
     "id": 36,
     "title": "Tile Tactician",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/tile-tactician.html",
+    "description": "Slide tiles to arrange numbers in order and solve a tactical board puzzle."
   },
   {
     "id": 37,
     "title": "Prism Path",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/prism-path.html",
+    "description": "Rotate mirrors and guide a beam through a prism grid to its target."
   },
   {
     "id": 38,
     "title": "Switch Storm",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/switch-storm.html",
+    "description": "Toggle linked switches to turn every board light on in as few moves as possible."
   },
   {
     "id": 39,
     "title": "Hexa Hive",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/hexa-hive.html",
+    "description": "Claim hex cells, connect your hive and outscore the computer opponent."
   },
   {
     "id": 40,
     "title": "Portal Pairs",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/portal-pairs.html",
+    "description": "Match portal symbols in a memory game with a limited number of turns."
   },
   {
     "id": 41,

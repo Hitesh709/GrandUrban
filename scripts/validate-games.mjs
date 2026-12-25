@@ -53,7 +53,7 @@ if (!gridlock.includes("submitScore('gridlock-escape'") || !gridlock.includes("g
   throw new Error("Gridlock Escape win score or achievement integration missing");
 }
 
-const progressionGames = ["neon-rush.html", "bike-rush.html", "pixel-platformer.html", "retro-blaster.html", "tank-arena.html", "space-defender.html", "games/echo-maze/index.html", "games/orbital-gardener/index.html", "games/windline/index.html"];
+const progressionGames = ["neon-rush.html", "bike-rush.html", "pixel-platformer.html", "retro-blaster.html", "tank-arena.html", "space-defender.html", "games/echo-maze/index.html", "games/orbital-gardener/index.html", "games/windline/index.html", "games/deep-core/index.html"];
 for (const gamePath of progressionGames) {
   const source = fs.readFileSync(gamePath, "utf8");
   if (!source.includes("GrandUrbanEngine.submitScore")) throw new Error(`Missing score submission: ${gamePath}`);

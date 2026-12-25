@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 9,
-  "uniquePlayableGames": 9,
-  "notice": "9 distinct first-party playable games are currently hosted. The 1000-game target means 1000 different games, not repeated levels or reskins. Each added title has its own gameplay loop and entry file.",
+  "hostedCount": 12,
+  "uniquePlayableGames": 12,
+  "notice": "12 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -95,6 +95,36 @@
       "thumbnail": "📡",
       "status": "playable",
       "controls": "Type displayed call signs; Enter submits"
+    },
+    {
+      "id": "gridlock-escape",
+      "title": "Gridlock Escape",
+      "genre": "Traffic Puzzle",
+      "description": "Slide traffic vehicles along their lanes and clear the red car's path out of a jam.",
+      "entry": "games/gridlock-escape/index.html",
+      "thumbnail": "🚦",
+      "status": "playable",
+      "controls": "Drag vehicles with mouse or touch"
+    },
+    {
+      "id": "windline",
+      "title": "Windline",
+      "genre": "Arcade / Flight",
+      "description": "Glide through moving wind tunnels, collect rings and manage lift to survive a sky course.",
+      "entry": "games/windline/index.html",
+      "thumbnail": "🪂",
+      "status": "playable",
+      "controls": "Hold Space or tap to rise; release to dive"
+    },
+    {
+      "id": "deep-core",
+      "title": "Deep Core",
+      "genre": "Mining / Resource Puzzle",
+      "description": "Explore a tiled underground mine, collect crystals and reach the elevator while conserving energy.",
+      "entry": "games/deep-core/index.html",
+      "thumbnail": "⛏️",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move; Space mines adjacent crystal"
     }
   ]
 }

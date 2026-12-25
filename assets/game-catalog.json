@@ -323,41 +323,41 @@
     "id": 41,
     "title": "Goal Rush",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/goal-rush.html",
+    "description": "Arcade soccer shootout: aim your shot, beat the keeper and score goals."
   },
   {
     "id": 42,
     "title": "Hoop Hero",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/hoop-hero.html",
+    "description": "Time your basketball shots to sink hoops and build a streak."
   },
   {
     "id": 43,
     "title": "Tennis Blitz",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/tennis-blitz.html",
+    "description": "Rally against an arcade rival by timing returns and moving across the court."
   },
   {
     "id": 44,
     "title": "Cricket Smash",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/cricket-smash.html",
+    "description": "Swing at incoming deliveries, score runs and avoid getting bowled."
   },
   {
     "id": 45,
     "title": "Penalty Pro",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/penalty-pro.html",
+    "description": "Take penalty kicks with directional aim and power timing against a goalie."
   },
   {
     "id": 46,

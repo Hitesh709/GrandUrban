@@ -371,9 +371,9 @@
     "id": 47,
     "title": "Skate Street",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/skate-street.html",
+    "description": "Skate an endless neon street, jump barriers, collect stars, and chase your high score."
   },
   {
     "id": 48,

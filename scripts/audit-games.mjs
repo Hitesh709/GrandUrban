@@ -81,7 +81,8 @@ else {
   }
 }
 
-fs.rmSync(syntaxTempDir, { recursive: true, force: true });\nconsole.log(`GrandUrban QA: ${files.length} game pages inspected; ${scripts} contain scripts; ${inlineScriptsChecked} inline scripts syntax-checked; ${warnings.length} warning(s); ${errors.length} error(s).`);
+fs.rmSync(syntaxTempDir, { recursive: true, force: true });
+console.log(`GrandUrban QA: ${files.length} game pages inspected; ${scripts} contain scripts; ${inlineScriptsChecked} inline scripts syntax-checked; ${warnings.length} warning(s); ${errors.length} error(s).`);
 for (const warning of warnings) console.warn('WARN:', warning);
 for (const error of errors) console.error('ERROR:', error);
 if (errors.length) process.exit(1);

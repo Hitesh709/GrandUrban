@@ -443,41 +443,41 @@
     "id": 56,
     "title": "Robot Rescue",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/robot-rescue.html",
+    "description": "Guide a rescue robot through a scrolling facility, collect power cells, and dodge security hazards."
   },
   {
     "id": 57,
     "title": "Time Traveler",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/time-traveler.html",
+    "description": "Switch between past and future lanes to avoid obstacles and gather time crystals."
   },
   {
     "id": 58,
     "title": "Treasure Trail",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/treasure-trail.html",
+    "description": "Follow a winding trail, choose safe routes, collect treasure, and avoid traps."
   },
   {
     "id": 59,
     "title": "Dragon Flight",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/dragon-flight.html",
+    "description": "Fly a little dragon through canyon gates, dodge rocks, and collect flame gems."
   },
   {
     "id": 60,
     "title": "Subzero Station",
     "category": "Adventure",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/subzero-station.html",
+    "description": "Keep moving through a frozen station, leap over ice hazards, and collect warm-up energy."
   },
   {
     "id": 61,

@@ -163,41 +163,41 @@
     "id": 21,
     "title": "Jungle Jumper",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/jungle-jumper.html",
+    "description": "Hop across jungle platforms, dodge thorn traps, stomp bugs and gather fruit."
   },
   {
     "id": 22,
     "title": "Cloud Climber",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/cloud-climber.html",
+    "description": "Ascend drifting cloud platforms, leap over gaps and collect sky gems."
   },
   {
     "id": 23,
     "title": "Pixel Parkour",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/pixel-parkour.html",
+    "description": "Sprint, jump and slide through a pixel city obstacle course for a high score."
   },
   {
     "id": 24,
     "title": "Frostbound",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/frostbound.html",
+    "description": "Cross slippery ice platforms, evade snow creatures and collect frost crystals."
   },
   {
     "id": 25,
     "title": "Lava Leap",
     "category": "Platform",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/lava-leap.html",
+    "description": "Jump between safe ledges over rising lava, collect gems and survive the heat."
   },
   {
     "id": 26,

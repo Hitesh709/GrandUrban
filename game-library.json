@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 30,
-  "uniquePlayableGames": 30,
-  "notice": "25 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 31,
+  "uniquePlayableGames": 31,
+  "notice": "31 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -305,6 +305,16 @@
       "thumbnail": "🪸",
       "status": "playable",
       "controls": "Arrow keys or WASD to swim; collect 9 jewels and avoid predators."
+    },
+    {
+      "id": "emberline",
+      "title": "Emberline",
+      "genre": "Flame Survival / Arcade",
+      "description": "Keep a glowing traveler alive through an ash field, collect twelve embers, dodge roaming wraiths, and reach the beacon before time runs out.",
+      "entry": "games/emberline/index.html",
+      "thumbnail": "🔥",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or touch-drag to move; collect 12 embers, avoid wraiths; R restarts"
     }
   ]
 }

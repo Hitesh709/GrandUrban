@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 12,
-  "uniquePlayableGames": 12,
-  "notice": "12 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 13,
+  "uniquePlayableGames": 13,
+  "notice": "13 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -125,6 +125,16 @@
       "thumbnail": "⛏️",
       "status": "playable",
       "controls": "Arrow keys/WASD to move; Space mines adjacent crystal"
+    },
+    {
+      "id": "crystal-circuit",
+      "title": "Crystal Circuit",
+      "genre": "Neon Logic Puzzle",
+      "description": "Rotate glowing conduit tiles to connect the energy source to the crystal core before your move limit runs out; each level tightens the puzzle.",
+      "entry": "games/crystal-circuit/index.html",
+      "thumbnail": "💠",
+      "status": "playable",
+      "controls": "Click/tap tiles to rotate; R restarts"
     }
   ]
 }

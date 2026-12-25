@@ -643,81 +643,81 @@
     "id": 81,
     "title": "Beat Drop",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/beat-drop.html",
+    "description": "Hit the beat markers as they reach the pulse line and build a streak with accurate timing."
   },
   {
     "id": 82,
     "title": "Rhythm Rocket",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/rhythm-rocket.html",
+    "description": "Launch your rocket through rhythm gates by pressing in time with the pulse."
   },
   {
     "id": 83,
     "title": "Synth Runner",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/synth-runner.html",
+    "description": "Run across a neon music track, jump over beats and collect sound shards."
   },
   {
     "id": 84,
     "title": "Drum Dash",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/drum-dash.html",
+    "description": "Tap drum hits in sequence to score combos and keep the groove alive."
   },
   {
     "id": 85,
     "title": "Echo Keys",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/echo-keys.html",
+    "description": "Repeat the glowing note pattern from memory and advance through longer melodies."
   },
   {
     "id": 86,
     "title": "Dance Lights",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/dance-lights.html",
+    "description": "Match left, right, and jump dance cues as the light rhythm speeds up."
   },
   {
     "id": 87,
     "title": "Bass Bounce",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/bass-bounce.html",
+    "description": "Bounce a bass orb between platforms and land on the beat to earn points."
   },
   {
     "id": 88,
     "title": "Melody Match",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/melody-match.html",
+    "description": "Pair matching musical tiles and clear the board with as few moves as possible."
   },
   {
     "id": 89,
     "title": "Sound Sprint",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/sound-sprint.html",
+    "description": "Sprint through sound waves, dodge obstacles, and collect audio tokens."
   },
   {
     "id": 90,
     "title": "Tempo Twins",
     "category": "Music",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/tempo-twins.html",
+    "description": "Control two rhythm characters together and sync their moves to score."
   },
   {
     "id": 91,

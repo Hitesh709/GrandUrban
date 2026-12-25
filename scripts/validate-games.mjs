@@ -60,3 +60,12 @@ for (const gamePath of progressionGames) {
   const engineAlias = /\bE\s*=\s*GrandUrbanEngine\b/.test(source) && /\bE\.submitScore\s*\(/.test(source);
   if (!directEngine && !engineAlias) throw new Error(`Missing score submission or valid engine alias: ${gamePath}`);
 }
+
+const engine = fs.readFileSync("engine.js", "utf8");
+if (!engine.includes("gameOver(data={})") || !engine.includes("grandurban-game-over")) {
+  throw new Error("Shared engine game-over event integration missing");
+}
+const playerPage = fs.readFileSync("play.html", "utf8");
+if (!playerPage.includes("grandurban-game-over") || !playerPage.includes('id="postgame"') || !playerPage.includes('id="next"')) {
+  throw new Error("Post-game replay/next-game flow missing from player page");
+}

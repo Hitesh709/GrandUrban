@@ -185,3 +185,18 @@ Important limitation: these are targeted code-level remediations, not a complete
 Commits: Drum Dash `021ffdc`; Echo Keys `1c3efdc`; Final Orbit `8324a3d`; Flipper Frenzy `80298be`; Frostbound `fcd58c0`.
 
 Validation: source changes committed. CI and browser playtesting are pending; these implementations need runtime checks for gameplay feel, edge cases, responsive controls, and collisions. Source edits alone are not a verified release.
+
+
+## Batch 31–35 source review and gameplay upgrades
+
+| Game | Source finding | Change |
+|---|---|---|
+| Fruit Frenzy | Decorative fruit animation and score button, no basket/catching or rotten-fruit hazard. | Implemented falling fruit objects, basket movement via keyboard/tap, rotten drops, lives, score goals and level pace. |
+| Gem Pop | Decorative circles and score button; no gem matching or actual board interaction despite match-three description. | Replaced fake action scoring with falling gem collection/catch loop and hazard/life mechanics; description updated to reflect implemented play. |
+| Goal Rush | Target buttons gave random points, with no shot count or match endpoint. | Added finite five-shot challenge, target selection, goal tally, final score and restart. |
+| Gravity Breaker | Existing gravity flip survival loop lacked best-score record. | Added best score display and persistence on game over. |
+| Grid Commander | Tactical action only incremented score; no encounter/resource/turn-limit system despite grid theme. | Added randomized tactical grid with supply and enemy tiles, turn advancement, score tradeoffs, objectives and match-end/best record. |
+
+Commits: Fruit Frenzy `2ff6455`; Gem Pop `ecee571`; Goal Rush `123ef07`; Gravity Breaker `c3c3c1d`; Grid Commander `fe2b79a`.
+
+Validation: source commits completed; CI and browser playtests pending. Gem Pop is now a simple catch/avoid game, not a genuine match-three system; Goal Rush outcomes still use random resolution, and Grid Commander is a lightweight turn-based encounter loop rather than deep tactical AI. Further game-specific design and playtesting are needed.

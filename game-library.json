@@ -2,8 +2,8 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 28,
-  "uniquePlayableGames": 28,
+  "hostedCount": 29,
+  "uniquePlayableGames": 29,
   "notice": "25 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
@@ -285,6 +285,16 @@
       "thumbnail": "🫧",
       "status": "playable",
       "controls": "Arrow keys or WASD to steer; collect 10 pearls and dodge jellyfish."
+    },
+    {
+      "id": "clockwork-garden",
+      "title": "Clockwork Garden",
+      "genre": "Collection / Arcade Survival",
+      "description": "Guide a tiny automaton through a mechanical garden, collect eight glowing gear-seeds and avoid patrolling sentries before its energy runs out.",
+      "entry": "games/clockwork-garden/index.html",
+      "thumbnail": "⚙️",
+      "status": "playable",
+      "controls": "Arrow keys or WASD to move; collect 8 gear-seeds and avoid sentries."
     }
   ]
 }

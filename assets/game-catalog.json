@@ -363,9 +363,9 @@
     "id": 46,
     "title": "Baseball Blast",
     "category": "Sports",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/baseball-blast.html",
+    "description": "Arcade baseball batting: time your swing against changing pitches to hit singles, doubles and home runs."
   },
   {
     "id": 47,

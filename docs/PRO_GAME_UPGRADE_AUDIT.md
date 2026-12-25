@@ -576,3 +576,15 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Already present in source and not redundantly modified:** Orbital Outpost, Paddle Panic, Paper Plane, Pixel Parkour, Pixel Rally's best-score tracking, Pocket Farm, Polar Expedition, Portal Pairs, Prism Path, Quick Draw, Resource Rush, Retro Invaders, Rhythm Rocket, Robo Rampage, Shadow Strike, Signal Siege, Skate Street, Sky Temple, Skyline Sprint, Snake Nova, Sound Sprint.
 - **Audit caveat:** this 25-game pass is targeted source-level polish, not a full game design or browser/mobile QA pass. Some listed games still use simplified/repetitive action loops and need deeper gameplay redesign.
 - CI run for this batch: check current GitHub Actions before claiming green.
+
+
+### Phase 3 — 25-game source reliability audit (games 01–25)
+Reviewed the first 25 catalog games: Aqua Velocity, Asteroid Ace, Baseball Blast, Bass Bounce, Battle Bots Arena, Beat Drop, Block Shift, Bouncer 3000, Bowling Boss, Bubble Burst, Cafe Dash, Candy Canyon, Castle Quest, Circuit Courier, Cloud Climber, Coin Cascade, Color Circuit, Color Clash, Cosmic Blaster, Cricket Smash, Crystal Caverns, Dance Lights, Deep Sea Dive, Desert Dash, and Dragon Flight.
+
+Confirmed code fixes:
+- **Bowling Boss** (`db4c5da7c676b8a77b207c6c93f63615e8e75121`): repaired a stray `undefined` before the click-handler declaration that broke its inline script.
+- **Asteroid Ace** (`c3eed5bb78d961fbfe4a7dd465fbafea9b58f93e`): key-up now releases only the key that was actually lifted; releasing one key no longer cancels all simultaneous movement/fire input.
+- **Dance Lights** (`7e12f1f9cf1454d4284d7498b4233dbfd4bca770`): ignore unrelated keyboard presses instead of submitting an undefined cue and counting it as a miss.
+- **Candy Canyon** (`dc62b1144cb9aa75fe3ff8d23b12096b050a22c2`) and **Cloud Climber** (`44336df1bd5fcd17b171e70bfcf160c725a4dd08`): clear held movement keys and stop the game loop on browser focus loss.
+
+This batch was a targeted source audit; only the five listed games received code changes. Other catalog games in this 25-game range were inspected but not rewritten where no clear low-risk defect was identified. Browser/mobile playtesting remains outstanding.

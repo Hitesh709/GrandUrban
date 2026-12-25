@@ -394,3 +394,14 @@ CI/browser verification pending; this batch is source-committed but not yet labe
 - Tower Tactics (`e72701f`): replaced random score-only actions with a grid territory advance/capture mechanic, adjacent enemy claiming, objective scoring and turn limit.
 
 CI/browser verification pending for this batch; source updates committed but not yet labeled CI-passed or browser-tested.
+
+
+## Alphabetical gameplay batch 101–105 (Dec 25, 2026)
+
+- Treasure Trail (`cde40e9`): restart generation token prevents old loops continuing and best score is persisted.
+- Turbo Tunnel (`c6a45d1`): restart cancels prior animation frame, preventing duplicate loop chains.
+- Volcano Escape (`797c4b2`): replaced random tap-score challenge with rising lava, lane movement, falling rocks, collectible escape tokens and survival waves.
+- Volley Vortex (`5fa7552`): replaced arbitrary score taps with ball rally physics, net bounce, timed return action and rally-fail state.
+- Word Wizard (`9deb6b8`): timer now clears on restart; best timed-round score persists.
+
+CI/browser verification pending; source updates committed but not yet labeled CI-passed or browser-tested.

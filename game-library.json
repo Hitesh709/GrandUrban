@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 6,
-  "uniquePlayableGames": 6,
-  "notice": "This library currently contains 6 distinct playable original games. The 1000-game target means 1000 different games, not repeated levels or reskins. New unique games will be added as separately implemented titles.",
+  "hostedCount": 9,
+  "uniquePlayableGames": 9,
+  "notice": "9 distinct first-party playable games are currently hosted. The 1000-game target means 1000 different games, not repeated levels or reskins. Each added title has its own gameplay loop and entry file.",
   "games": [
     {
       "id": "neon-rush",
@@ -65,6 +65,36 @@
       "thumbnail": "🚀",
       "status": "playable",
       "controls": "Arrow keys/A-D and Space to shoot"
+    },
+    {
+      "id": "echo-maze",
+      "title": "Echo Maze",
+      "genre": "Puzzle / Navigation",
+      "description": "Navigate a dark maze by sending sonar pulses that briefly reveal walls and the exit; manage pulse cooldown while avoiding roaming sentinels.",
+      "entry": "games/echo-maze/index.html",
+      "thumbnail": "🔊",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to move, Space sonar pulse; touch buttons"
+    },
+    {
+      "id": "orbital-gardener",
+      "title": "Orbital Gardener",
+      "genre": "Simulation / Puzzle",
+      "description": "Seed a rotating space garden, redirect water droplets with gravity switches, and grow a target pattern before oxygen runs out.",
+      "entry": "games/orbital-gardener/index.html",
+      "thumbnail": "🪴",
+      "status": "playable",
+      "controls": "Click/tap gravity nodes; Space pause; touch friendly"
+    },
+    {
+      "id": "signal-sprint",
+      "title": "Signal Sprint",
+      "genre": "Typing / Reflex",
+      "description": "Decode incoming radio call signs by typing them accurately before their signal bars fade; chain clean transmissions for combo points.",
+      "entry": "games/signal-sprint/index.html",
+      "thumbnail": "📡",
+      "status": "playable",
+      "controls": "Type displayed call signs; Enter submits"
     }
   ]
 }

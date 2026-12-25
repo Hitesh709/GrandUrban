@@ -56,5 +56,7 @@ if (!gridlock.includes("submitScore('gridlock-escape'") || !gridlock.includes("g
 const progressionGames = ["neon-rush.html", "bike-rush.html", "pixel-platformer.html", "retro-blaster.html", "tank-arena.html", "space-defender.html", "games/echo-maze/index.html", "games/orbital-gardener/index.html", "games/windline/index.html", "games/deep-core/index.html"];
 for (const gamePath of progressionGames) {
   const source = fs.readFileSync(gamePath, "utf8");
-  const directEngine = source.includes("GrandUrbanEngine.submitScore");\n  const engineAlias = /\\b(?:const|let|var)\\s+E\\s*=\\s*GrandUrbanEngine\\b/.test(source) && /\\bE\\.submitScore\\s*\\(/.test(source);\n  if (!directEngine && !engineAlias) throw new Error(`Missing score submission or valid engine alias: ${gamePath}`);
+  const directEngine = source.includes("GrandUrbanEngine.submitScore");
+  const engineAlias = /\\b(?:const|let|var)\\s+E\\s*=\\s*GrandUrbanEngine\\b/.test(source) && /\\bE\\.submitScore\\s*\\(/.test(source);
+  if (!directEngine && !engineAlias) throw new Error(`Missing score submission or valid engine alias: ${gamePath}`);
 }

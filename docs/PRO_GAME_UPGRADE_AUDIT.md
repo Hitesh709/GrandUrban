@@ -305,3 +305,18 @@ Validation: Source edits committed on main. CI and browser playtesting remain pe
 Commits: Pixel Parkour `82fa70c`; Pixel Rally `514a893`; Pocket Chess `3193d61`; Pocket Farm `21cebcf`; Polar Expedition `72e9671`.
 
 Validation: Changes committed to main. CI and browser playtesting pending. These are source-level improvements, not a release-ready certification. Verify parkour controls/collision and lives, rally collision and restart, chess score/turn balance, farm progress and expedition end screen in browser.
+
+
+## Batch 71–75 source review and gameplay improvements
+
+| Game | Finding | Change |
+|---|---|---|
+| Portal Pairs | Nested initialization/drawing functions prevented a clean matching-card loop; mismatch/reset handling was unreliable. | Rebuilt 8-pair memory game with shuffled deck, reveal/match lock, score/moves and victory state. |
+| Prism Path | Mirror buttons only increased score; there was no beam routing evaluation. | Added beam path tracing through a 4×4 mirror board and target detection when the beam reaches tile 16. |
+| Quick Draw | Canvas was decorative; action button incremented score rather than testing aim/reflex. | Added 30-second click-the-moving-target mode, misses/lives, score/level and timer finish/restart. |
+| Resource Rush | Campaign had no restart UI; state after starvation/deadline was difficult to recover. | Added campaign reset and clear starvation/deadline terminal handling; victory at five buildings. |
+| Retro Invaders | Decorative aliens and action-score loop had no shooting mechanics. | Added player movement, firing projectiles, alien hit checks, descending wave threat, lives and wave progression. |
+
+Commits: Portal Pairs `b1f4d9a`; Prism Path `2bb8709`; Quick Draw `0a1ce68`; Resource Rush `8a7748c`; Retro Invaders `dc1ce2f`.
+
+Validation: Source changes committed to main. CI and browser playtesting pending. Prism Path's routing rules are simplified, and Retro Invaders still needs balance/touch QA; no release-ready certification.

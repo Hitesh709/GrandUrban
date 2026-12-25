@@ -2,8 +2,8 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 29,
-  "uniquePlayableGames": 29,
+  "hostedCount": 30,
+  "uniquePlayableGames": 30,
   "notice": "25 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
@@ -295,6 +295,16 @@
       "thumbnail": "⚙️",
       "status": "playable",
       "controls": "Arrow keys or WASD to move; collect 8 gear-seeds and avoid sentries."
+    },
+    {
+      "id": "coral-crown",
+      "title": "Coral Crown",
+      "genre": "Underwater Arcade / Survival",
+      "description": "Swim through a vivid reef, collect nine coral jewels, evade reef predators and preserve your vitality shells to restore the Coral Crown.",
+      "entry": "games/coral-crown/index.html",
+      "thumbnail": "🪸",
+      "status": "playable",
+      "controls": "Arrow keys or WASD to swim; collect 9 jewels and avoid predators."
     }
   ]
 }

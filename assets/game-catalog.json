@@ -483,81 +483,81 @@
     "id": 61,
     "title": "Tap Titan",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/tap-titan.html",
+    "description": "Tap fast to charge your titan, break targets, and beat the timer."
   },
   {
     "id": 62,
     "title": "Bubble Burst",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/bubble-burst.html",
+    "description": "Pop colorful bubbles by aiming shots into matching clusters."
   },
   {
     "id": 63,
     "title": "Fruit Frenzy",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/fruit-frenzy.html",
+    "description": "Catch falling fruit in your basket while avoiding rotten drops."
   },
   {
     "id": 64,
     "title": "Stack Master",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/stack-master.html",
+    "description": "Drop moving blocks and stack them with precision to build a tall tower."
   },
   {
     "id": 65,
     "title": "Idle Planet",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/idle-planet.html",
+    "description": "Grow your tiny planet by collecting energy and upgrading its orbiting resources."
   },
   {
     "id": 66,
     "title": "Pocket Farm",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/pocket-farm.html",
+    "description": "Plant seeds, harvest crops, and earn coins in a tiny farming loop."
   },
   {
     "id": 67,
     "title": "Cafe Dash",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/cafe-dash.html",
+    "description": "Serve customers by matching their orders before the patience meter runs out."
   },
   {
     "id": 68,
     "title": "Gem Pop",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/gem-pop.html",
+    "description": "Swap adjacent gems to make rows of three and clear the board."
   },
   {
     "id": 69,
     "title": "Paper Plane",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/paper-plane.html",
+    "description": "Fly a paper plane through gaps, catch stars, and avoid obstacles."
   },
   {
     "id": 70,
     "title": "One More Turn",
     "category": "Casual",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/one-more-turn.html",
+    "description": "Spin through a compact turn-based puzzle, gather points, and chase the best score."
   },
   {
     "id": 71,

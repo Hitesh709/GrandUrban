@@ -102,6 +102,6 @@ if (!pixelPlatformer.includes("Candy-colored fantasy sky") || !pixelPlatformer.i
 }
 
 const retroBlaster = fs.readFileSync("retro-blaster.html", "utf8");
-if (!retroBlaster.includes("Deep-space arcade scene") || !retroBlaster.includes("laser bloom") || !retroBlaster.includes("Glowing spaceship")) {
+if (!retroBlaster.includes("Deep-space arcade scene") || !retroBlaster.includes("animated nebula, stars, planets and laser bloom") || !retroBlaster.includes("g.createRadialGradient") || !retroBlaster.includes("g.shadowBlur=25")) {
   throw new Error("Retro Blaster visual upgrade hooks missing");
 }

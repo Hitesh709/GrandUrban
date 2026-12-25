@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 13,
-  "uniquePlayableGames": 13,
-  "notice": "13 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 14,
+  "uniquePlayableGames": 14,
+  "notice": "14 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -135,6 +135,16 @@
       "thumbnail": "💠",
       "status": "playable",
       "controls": "Click/tap tiles to rotate; R restarts"
+    },
+    {
+      "id": "starfall-salvage",
+      "title": "Starfall Salvage",
+      "genre": "Cosmic Survival Arcade",
+      "description": "Pilot a glowing salvage drone through a procedural asteroid belt, collect crystals, dodge hazards, and pulse-shield nearby rocks as waves intensify.",
+      "entry": "games/starfall-salvage/index.html",
+      "thumbnail": "🚀",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or drag/touch to steer; Space/click pulse shield"
     }
   ]
 }

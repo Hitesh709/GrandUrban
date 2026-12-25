@@ -86,3 +86,7 @@ if (engine.includes("if(r&&r.accepted)G.gameOver")) {
 if (!neonRush.includes("Dramatic boost trails") || !neonRush.includes("Animated road-side neon pylons") || !neonRush.includes("Collectible-style score sparkles") || !neonRush.includes("boosting?'#ffd35a':'#12bde8'")) {
   throw new Error("Neon Rush visual upgrade hooks missing");
 }
+
+if (!neonRush.includes("Premium neon city backdrop") || !neonRush.includes("Reflective asphalt") || !neonRush.includes("Parallax skyline") || !neonRush.includes("createRadialGradient")) {
+  throw new Error("Neon Rush premium cityscape graphics missing");
+}

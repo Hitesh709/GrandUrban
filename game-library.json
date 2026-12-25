@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 15,
-  "uniquePlayableGames": 15,
-  "notice": "15 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 16,
+  "uniquePlayableGames": 16,
+  "notice": "16 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -155,6 +155,16 @@
       "thumbnail": "⌛",
       "status": "playable",
       "controls": "Arrow keys/WASD or touch directional pad; Z/Backspace rewinds; R resets"
+    },
+    {
+      "id": "rift-runner",
+      "title": "Rift Runner",
+      "genre": "Dimensional Survival Arcade",
+      "description": "Run through three parallel realities, shift lanes to dodge dimensional barriers, collect rift shards, and spend rechargeable phase energy to dash through danger as speed rises.",
+      "entry": "games/rift-runner/index.html",
+      "thumbnail": "🌀",
+      "status": "playable",
+      "controls": "Left/right or A/D switch lanes; Space or tap phase dash; swipe on touch; R restarts"
     }
   ]
 }

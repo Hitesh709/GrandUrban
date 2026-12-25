@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 31,
-  "uniquePlayableGames": 31,
-  "notice": "31 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 35,
+  "uniquePlayableGames": 35,
+  "notice": "35 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -315,6 +315,46 @@
       "thumbnail": "🔥",
       "status": "playable",
       "controls": "Arrow keys/WASD or touch-drag to move; collect 12 embers, avoid wraiths; R restarts"
+    },
+    {
+      "id": "fable-ferry",
+      "title": "Fable Ferry",
+      "genre": "River Crossing / Logic",
+      "description": "Ferry forest friends across a moonlit river with limited boat capacity; keep rival creatures apart and solve a sequence of clever crossing puzzles.",
+      "entry": "games/fable-ferry/index.html",
+      "thumbnail": "⛴️",
+      "status": "playable",
+      "controls": "Click/tap passengers to board; click ferry to cross; R resets"
+    },
+    {
+      "id": "mosslight",
+      "title": "Mosslight",
+      "genre": "Nature Exploration / Collection",
+      "description": "Explore a bioluminescent forest, gather twelve glowing spores, evade wandering thornlings, and restore the ancient moss shrine before dusk.",
+      "entry": "games/mosslight/index.html",
+      "thumbnail": "🌿",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or touch-drag; collect 12 spores; R restarts"
+    },
+    {
+      "id": "skyrail-switch",
+      "title": "Skyrail Switch",
+      "genre": "Rail Routing / Timing Puzzle",
+      "description": "Switch floating rail junctions to guide a moving sky-tram through checkpoints, collect energy tokens, and avoid blocked tracks before the timer expires.",
+      "entry": "games/skyrail-switch/index.html",
+      "thumbnail": "🚈",
+      "status": "playable",
+      "controls": "Click/tap junctions to switch tracks; Space pauses; R restarts"
+    },
+    {
+      "id": "lunar-lifeline",
+      "title": "Lunar Lifeline",
+      "genre": "Space Rescue / Survival",
+      "description": "Pilot a rescue pod across a lunar field, collect oxygen capsules, retrieve stranded crew markers, and land at the base while steering clear of meteor hazards.",
+      "entry": "games/lunar-lifeline/index.html",
+      "thumbnail": "🌕",
+      "status": "playable",
+      "controls": "Arrow keys/WASD to pilot; collect 3 crew and oxygen; R restarts"
     }
   ]
 }

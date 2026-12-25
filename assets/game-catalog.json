@@ -83,41 +83,41 @@
     "id": 11,
     "title": "Asteroid Ace",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/asteroid-ace.html",
+    "description": "Space action shooter with ship movement, enemy asteroids, energy and firing."
   },
   {
     "id": 12,
     "title": "Star Defender",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/star-defender.html",
+    "description": "Starbase defense shooter with incoming enemies and survival scoring."
   },
   {
     "id": 13,
     "title": "Laser Legends",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/laser-legends.html",
+    "description": "Laser action arena with moving targets, dodging and score chase."
   },
   {
     "id": 14,
     "title": "Mech Mayhem",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/mech-mayhem.html",
+    "description": "Battle mech action game with enemy waves and projectile combat."
   },
   {
     "id": 15,
     "title": "Shadow Strike",
     "category": "Action",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/shadow-strike.html",
+    "description": "Shadow-themed action mission with movement, combat and survival."
   },
   {
     "id": 16,

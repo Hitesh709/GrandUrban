@@ -527,3 +527,22 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Final Orbit** (`9af3511d0437414aca1944e8d3f9fa9040e9b926`): draw a clear Game Over/restart overlay when lives run out.
 - **Flipper Frenzy** (`9e33f974dfbf482d53806ecfb0fce2419e6fb8c7`): action button alternates launch bias to steer the ball left/right rather than applying identical launches.
 - Static CI and browser/mobile playtesting pending for this batch.
+
+
+### Phase 2 — Fifteen-game continuation batch
+- **Frostbound** (`c4cd7e8f6b3b26faa833af64eb7478560e334a91`): records the run's best score when final hearts are lost and displays Game Over feedback.
+- **Fruit Frenzy** (`b30efa4cec1bfddeafbe39682d7d02f1450c4bcf`): save best score on each fruit catch; prior update also switched falling-item collision iteration to reverse-index traversal to avoid skipped removals.
+- **Goal Rush** (`274d2392558c6e48fdf4e601e24f596d3fe7651d`): save best score after every successful goal, rather than only at final whistle.
+- **Gravity Breaker** (`7360bd20633cfb302211ec289e3275d5c1ef3efd`): save score milestones from enemy clears as well as end-of-run; previous source update changed pickup removal to reverse iteration.
+- **Grid Commander** (`7ee5b5925f358f1c59fa2088aa84cf40cbf88733`): supply-turn feedback now includes current score; end-of-match best score persistence remains.
+- **Hex Wars** (`9a4f4cb70d49834ed52bcd4c2f4fccab56ccb4fc`): show territory totals and score/best score at match completion; persist best score.
+- **Hexa Hive** (`2ba0e51b47464a00e47f6b03b268949591f3bf99`): puzzle solved state disables the board buttons to prevent post-win extra moves.
+- **Hoop Hero** (`5ff275d4451d9b6d4319d639106cb7c45ba62f38`): persist best score after each successful basket.
+- **Idle Planet** (`82be723c5fa0e50d704b7b09a4cef27e437feee3`): save best energy score on manual planet taps.
+- **Jungle Jumper** (`e2be32d7417add3ff2e67b50b9b1dd9562b94127`): persist best score when reaching the portal.
+- **Kingdom Keeper** (`9322f3682b310bfb3071f06c798eb0d9ecad7830`): persist/display best campaign score after surviving 12 turns.
+- **Laser Labyrinth** (`bd4826adbd0d20bbc0b3b184595740f664785f51`): persist best score after reaching the maze exit.
+- **Laser Legends** (`41aa3616e8592c4416028f27e76d10b520323372`): game-over overlay now displays saved best score and retry.
+- **Lava Leap** (`d9ee584d48df1afe49b870931102394f71bd95cc`): persist best score when reaching the portal.
+- **Lost Temple** (`4120e5711a6155726321d16c049050414342d691`): persist/display best score after the 12-shot relic trial.
+- Static CI and browser/mobile playtesting pending for this batch.

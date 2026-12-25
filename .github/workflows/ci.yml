@@ -1,4 +1,4 @@
-name: Game CI
+name: GrandUrban Game CI
 
 on:
   push:
@@ -13,13 +13,13 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Validate game files
-        run: |
-          test -s index.html
-          test -s vercel.json
-          node -e "JSON.parse(require('fs').readFileSync('vercel.json','utf8'))"
-          grep -q 'NEON RUSH' index.html
-          grep -q 'function update' index.html
-          echo "Game files validated successfully."
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate portal and game manifest
+        run: node scripts/validate-games.mjs
+      - name: Validate Vercel configuration
+        run: node -e "JSON.parse(require('fs').readFileSync('vercel.json','utf8')); console.log('Vercel config JSON valid')"

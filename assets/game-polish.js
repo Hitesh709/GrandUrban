@@ -23,4 +23,23 @@ function guBlip(freq){if(!guSound)return;try{guAudio=guAudio||new(window.AudioCo
 guSoundBtn.addEventListener('click',()=>{guSound=!guSound;guSoundBtn.textContent=guSound?'🔊 Sound ON':'🔇 Sound OFF';guSoundBtn.setAttribute('aria-pressed',String(guSound));try{localStorage.setItem('guSound',guSound?'on':'off')}catch{}if(guSound)guBlip(620)});
 document.querySelectorAll('button').forEach(b=>{if(b!==guSoundBtn)b.addEventListener('click',()=>guBlip(380+Math.random()*360),{passive:true})});
 const first=document.querySelector('canvas');if(first&&first.parentElement)first.parentElement.insertBefore(hud,first);
+
+// Shared high-score persistence: works with each standalone game's existing score/best HUD.
+const guScore=document.querySelector('#score'),guBest=document.querySelector('#best');
+if(guScore&&guBest){
+  const guSlug=(document.title.split('|')[0]||'game').trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g);
+  const guKey='grandUrbanBest:'+guSlug;
+  let guRecord=0;
+  try{guRecord=Math.max(0,Number(localStorage.getItem(guKey))||0,Number(guBest.textContent)||0)}catch{}
+  guBest.textContent=guRecord;
+  let guLast=Number(guScore.textContent)||0;
+  const guSave=()=>{
+    const guNow=Number(guScore.textContent)||0;
+    if(guNow>guRecord){guRecord=guNow;guBest.textContent=guRecord;try{localStorage.setItem(guKey,String(guRecord))}catch{}}
+    guLast=guNow;
+  };
+  guSave();
+  new MutationObserver(guSave).observe(guScore,{childList:true,characterData:true,subtree:true});
+  window.addEventListener('pagehide',guSave);
+}
 })();

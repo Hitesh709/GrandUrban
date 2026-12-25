@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 14,
-  "uniquePlayableGames": 14,
-  "notice": "14 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 15,
+  "uniquePlayableGames": 15,
+  "notice": "15 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -145,6 +145,16 @@
       "thumbnail": "🚀",
       "status": "playable",
       "controls": "Arrow keys/WASD or drag/touch to steer; Space/click pulse shield"
+    },
+    {
+      "id": "chrono-courier",
+      "title": "Chrono Courier",
+      "genre": "Time-Trial Route Puzzle",
+      "description": "Race through a shifting city grid to collect a parcel and deliver it before time runs out; plan routes, dodge closing streets, and rewind limited moves.",
+      "entry": "games/chrono-courier/index.html",
+      "thumbnail": "⌛",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or touch directional pad; Z/Backspace rewinds; R resets"
     }
   ]
 }

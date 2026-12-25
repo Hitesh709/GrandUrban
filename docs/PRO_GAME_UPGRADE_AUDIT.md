@@ -509,3 +509,12 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Cloud Climber** (`c415104159f770e1d340058fe595f3c58efd2201`): show a visible game-over overlay and restart guidance when enemy damage consumes the final heart.
 - **Coin Cascade** (`761a364454595e447473c839bc69d5f4d8974ce0`): action button now alternates deterministic left/right movement instead of choosing a random direction, improving player control predictability.
 - Static CI and browser/mobile playtesting pending for this batch.
+
+
+### Phase 2 — Next five-game batch
+- **Cricket Smash** (`59cf74f9e9530070f91af0241695c6c093c2e4c7`): update and save the persistent best score after each scoring shot, not only at innings end.
+- **Crystal Caverns** (`2fc7920150134070f3db2c08cccbd36120ed8a63`): replace in-place array splicing during pickup iteration with filtering, preventing skipped adjacent pickup checks; stop scheduling gameplay frames after run ends.
+- **Dance Lights** (`f4726d4d14fde0626cb2d9ac55b21e2e04529a87`): add a bounded 25-cue session with a final score/combo/miss summary.
+- **Deep Sea Dive** (`41272b259747386fca2a46095959580ed8fe7eb3`): save and display best score across runs.
+- **Desert Dash** (`91e740b554460160bcd45490125b2b5c980a5fcd`): restore the start button and overlay content after game-over so the restart overlay remains usable.
+- Static CI and browser/mobile playtesting pending for this batch.

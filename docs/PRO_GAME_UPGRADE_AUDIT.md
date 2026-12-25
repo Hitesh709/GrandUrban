@@ -565,3 +565,14 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Nitro Rush**: game-over overlay already saves/displays best score in source.
 - **Number Nexus** (`cb64c15293104aae88bc94c4e397ed54b735c437`): saves solved-puzzle score and shows best.
 - Static CI and browser/mobile playtesting pending for this batch.
+
+
+### Phase 2 — Next 25 game polish batch (One More Turn through Sound Sprint)
+- **Pixel Rally** (`19448f142a5391ac538ef828a614e8d5c8a5e6c2`): clear held boost and stop the active run on window blur; display a restart overlay instead of leaving boost stuck.
+- **Penalty Pro** (`e8cce1d5681ba6dca206e1f9e11fbf6fe959e305`, `b9eb9f131554dd1f7dcf1499d67e771d360de36c`, `4506011ad1e79ab0a867dc90e68c69ceb54b36ab`): add best-score HUD, persist the top score after the ten-attempt round, and show it in the final feedback.
+- **Robot Rescue** (`d446ab81b335b34081ab93e8989f9a975ac823b0`): focus-loss message now explicitly indicates that a fresh run is required to resume.
+- **One More Turn** (`6cf15b37fc5ece6d32bef381a6ad6d492a7d251e`): added end-state bookkeeping for the next finish/replay polish pass; this is preparatory, not a complete game mechanic upgrade.
+- **Pocket Chess** (`4f3350eb61ead88407dc62c4d71b1343ed01b8bf`): verified match state declaration; no additional gameplay behavior change in this commit.
+- **Already present in source and not redundantly modified:** Orbital Outpost, Paddle Panic, Paper Plane, Pixel Parkour, Pixel Rally's best-score tracking, Pocket Farm, Polar Expedition, Portal Pairs, Prism Path, Quick Draw, Resource Rush, Retro Invaders, Rhythm Rocket, Robo Rampage, Shadow Strike, Signal Siege, Skate Street, Sky Temple, Skyline Sprint, Snake Nova, Sound Sprint.
+- **Audit caveat:** this 25-game pass is targeted source-level polish, not a full game design or browser/mobile QA pass. Some listed games still use simplified/repetitive action loops and need deeper gameplay redesign.
+- CI run for this batch: check current GitHub Actions before claiming green.

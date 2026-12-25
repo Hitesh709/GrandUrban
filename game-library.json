@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 22,
-  "uniquePlayableGames": 22,
-  "notice": "22 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 23,
+  "uniquePlayableGames": 23,
+  "notice": "23 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -225,6 +225,16 @@
       "thumbnail": "⚡",
       "status": "playable",
       "controls": "Arrow keys/WASD or swipe to move; R restarts stage"
+    },
+    {
+      "id": "skyhook-rescue",
+      "title": "Skyhook Rescue",
+      "genre": "Arcade / Crane Rescue",
+      "description": "Swing a crane hook over a stormy skyline, catch drifting survivors, and deliver them safely to rooftop landing zones while dodging storm hazards.",
+      "entry": "games/skyhook-rescue/index.html",
+      "thumbnail": "🪝",
+      "status": "playable",
+      "controls": "Left/right or A/D to swing; Space or tap to release/catch; R restarts"
     }
   ]
 }

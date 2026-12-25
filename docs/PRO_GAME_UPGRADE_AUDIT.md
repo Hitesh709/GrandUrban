@@ -290,3 +290,18 @@ Validation: targeted source changes committed to main. CI and browser playtests 
 Commits: One More Turn `5eb7724`; Orbital Outpost `58efe64`; Paddle Panic `b7dd093`; Paper Plane `89e095b`; Penalty Pro `4788259`.
 
 Validation: Source edits committed on main. CI and browser playtesting remain pending. Paddle Panic still needs real block collision/clearing and fair scoring; verify ball/paddle collision, touch input, lives/restart and Penalty Pro round behavior. No release-ready certification.
+
+
+## Batch 66–70 source review and gameplay improvements
+
+| Game | Finding | Change |
+|---|---|---|
+| Pixel Parkour | Touch movement could remain held after pointer cancellation or window focus loss. | Added pointer-cancel release and blur key reset. |
+| Pixel Rally | Rendering included an unreachable false-branch legacy drawing path. | Removed dead branch; retained current three-lane rally view. |
+| Pocket Chess | Match could reach its turn limit but still accept further actions. | Added terminal match lock and reset behavior. |
+| Pocket Farm | Score progression had no persistent personal best. | Added Best HUD and localStorage record. |
+| Polar Expedition | Action-score challenge had no defined expedition finish. | Added 10-action limit, final score and restart flow. |
+
+Commits: Pixel Parkour `82fa70c`; Pixel Rally `514a893`; Pocket Chess `3193d61`; Pocket Farm `21cebcf`; Polar Expedition `72e9671`.
+
+Validation: Changes committed to main. CI and browser playtesting pending. These are source-level improvements, not a release-ready certification. Verify parkour controls/collision and lives, rally collision and restart, chess score/turn balance, farm progress and expedition end screen in browser.

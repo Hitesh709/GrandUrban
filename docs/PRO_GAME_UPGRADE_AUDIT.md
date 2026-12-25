@@ -598,3 +598,23 @@ Confirmed code fixes:
 - **Echo Keys** (`d545dc0382f915f3cb18151695505784fe312245`): added the promised C/D/E/G keyboard note input and clears the previous melody interval when restarting, preventing an old sequence timer from continuing into the new round.
 
 Other source-level issues flagged for follow-up: several canvas games use generic one-button action controls despite help text describing movement/maze/flipper behavior; some need a more faithful input/gameplay implementation and further run-state auditing. This pass made only two targeted fixes, not a broad gameplay redesign. Browser/mobile playtesting remains outstanding.
+
+
+## Phase 5 — Late-catalog 10-game source review (Stack Master through Tennis Blitz)
+
+Reviewed the live source for games 96–105 by alphabetical catalog position (not assumed to match historical numeric game labels). Two confirmed logic defects were fixed:
+
+| Game | Source finding | Action/status |
+|---|---|---|
+| Stack Master | Precision stacking loop and restart present; score/goal progression is simple and tower can continue indefinitely. | Source review; balancing and playtest pending. |
+| Star Catcher | Catch/dodge loop, lives, score and local best persistence present; keyboard handler treats non-arrow keys as neutral movement/redraw. | Source review; input polish and playtest pending. |
+| Star Defender | Mission start set `run=true` but did not re-enter animation loop; game stayed frozen after pressing Start. | Fixed: start now calls loop; commit `a2667634`. CI pending at audit entry. |
+| Street Racer X | Three-lane obstacle/token loop, nitro boost, pause and best score present; frame loop continuously schedules RAF while idle. | Source review; pause/game-over polish and playtest pending. |
+| Subzero Station | Jump/hazard/collectible loop and energy drain present; action button also shifts player forward midair. | Source review; gameplay balance and playtest pending. |
+| Switch Storm | Lights Out toggles and restart present; text says turn all lights off but success test required all on. | Fixed: win condition now checks all switches off; commit `0a125d4f`. |
+| Synth Runner | Runner jump, obstacle collision, shards and lives present; uses element-ID globals in script, which can be brittle and needs browser validation. | Source review; DOM robustness and playtest pending. |
+| Tap Titan | Tap-to-damage/level loop works at source level; no timer despite description, and random damage reduces skill/strategy. | Source review; design/description mismatch pending. |
+| Tempo Twins | Random sequence memory and ten-round progression; delayed next-round callback may still fire after state changes, no explicit restart/end reset button. | Source review; timer lifecycle and playtest pending. |
+| Tennis Blitz | Random shot success and first-to-five match with restart. | Source review; scoring/rally abstraction and playtest pending. |
+
+This pass is source inspection plus two targeted source edits; it is not browser/mobile playtesting. CI must be checked separately after commits.

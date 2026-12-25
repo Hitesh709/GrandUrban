@@ -19,25 +19,25 @@
     "id": 3,
     "title": "Turbo Tunnel",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/turbo-tunnel.html",
+    "description": "Race through a three-lane neon tunnel, avoid barriers, and collect turbo chips."
   },
   {
     "id": 4,
     "title": "Skyline Sprint",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/skyline-sprint.html",
+    "description": "Run and jump across rooftops, collect stars, and stay above the city."
   },
   {
     "id": 5,
     "title": "Street Racer X",
     "category": "Racing",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/street-racer-x.html",
+    "description": "Switch lanes through urban traffic, collect nitro tokens, and survive rising speed."
   },
   {
     "id": 6,

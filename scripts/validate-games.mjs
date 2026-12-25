@@ -74,3 +74,11 @@ const portal = fs.readFileSync("index.html", "utf8");
 for (const feature of ["hostedShelf", "hostedLiveCount", "data-genre", "genre-wall"]) {
   if (!portal.includes(feature)) throw new Error("Landing page game discovery feature missing: " + feature);
 }
+
+const neonRush = fs.readFileSync("neon-rush.html", "utf8");
+if (!neonRush.includes("GrandUrbanEngine.gameOver({score,won:false,reason:'crash'})")) {
+  throw new Error("Neon Rush explicit game-over event integration missing");
+}
+if (engine.includes("if(r&&r.accepted)G.gameOver")) {
+  throw new Error("Score submission must not trigger game-over event");
+}

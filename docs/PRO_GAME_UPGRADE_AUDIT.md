@@ -170,3 +170,18 @@ Remediation commits on main:
 - Color Circuit target pattern `03b4495`; Cricket Smash six-ball innings `15f2cf5` remain in place.
 
 Important limitation: these are targeted code-level remediations, not a complete redesign. Candy Canyon and Castle Quest still share much of the procedural platformer structure; Castle-specific keys/quest/level content is not implemented. Cloud Climber still uses a side-scrolling platform course rather than true vertical ascent. Full authored levels, browser playtests, scoring balance, and accessibility review remain open. CI is necessary but not equivalent to gameplay QA.
+
+
+## Batch 26–30 source review and targeted upgrades
+
+| Game | Finding | Change |
+|---|---|---|
+| Drum Dash | Script literally revealed the sequence to memorize, making the memory/rhythm challenge trivial; no active visual cue during playback. | Replaced text reveal with timed drum-pad light playback, then player repeats pattern; score/combo/pattern progression retained. |
+| Echo Keys | Wrong input cleared sequence but left player in input mode, creating confusing retry; Show Melody could continue a stale run. | Wrong note now replays the melody; Start initializes a fresh randomized sequence and resets level/score/notes. |
+| Final Orbit | Entire game was a static orbit illustration with action button simply adding points; no movement hazards or survival. | Added two-lane orbital switching, moving orbital hazards, collision/lives, score/level progression, game-over and persistent best score. |
+| Flipper Frenzy | Was also static illustration plus score-per-button action, no ball or pinball physics. | Added moving ball, walls, bumper collisions, flipper launch zone, lives, score/level and best-score save. |
+| Frostbound | Platformer clone lacked persistent record and a level objective. | Added best-score HUD/storage and icy summit portal / completion state. |
+
+Commits: Drum Dash `021ffdc`; Echo Keys `1c3efdc`; Final Orbit `8324a3d`; Flipper Frenzy `80298be`; Frostbound `fcd58c0`.
+
+Validation: source changes committed. CI and browser playtesting are pending; these implementations need runtime checks for gameplay feel, edge cases, responsive controls, and collisions. Source edits alone are not a verified release.

@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 35,
-  "uniquePlayableGames": 35,
-  "notice": "35 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 40,
+  "uniquePlayableGames": 40,
+  "notice": "40 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -355,6 +355,56 @@
       "thumbnail": "🌕",
       "status": "playable",
       "controls": "Arrow keys/WASD to pilot; collect 3 crew and oxygen; R restarts"
+    },
+    {
+      "id": "clocktower-climb",
+      "title": "Clocktower Climb",
+      "genre": "Vertical Platformer",
+      "description": "Climb a towering clockwork structure, leap between moving platforms, collect brass cogs, and avoid swinging pendulums before reaching the rooftop bell.",
+      "entry": "games/clocktower-climb/index.html",
+      "thumbnail": "🕰️",
+      "status": "playable",
+      "controls": "Arrow keys/A-D move; Space/Up jumps; R restarts"
+    },
+    {
+      "id": "deep-sea-delivery",
+      "title": "Deep Sea Delivery",
+      "genre": "Underwater Navigation / Arcade",
+      "description": "Steer a tiny delivery sub through reef corridors, retrieve glowing parcels, dodge roaming sea mines, and return them to the harbor dock with limited hull strength.",
+      "entry": "games/deep-sea-delivery/index.html",
+      "thumbnail": "🌊",
+      "status": "playable",
+      "controls": "Arrow keys/WASD steer; collect 10 parcels; R restarts"
+    },
+    {
+      "id": "tumble-temple",
+      "title": "Tumble Temple",
+      "genre": "Rolling Physics / Puzzle",
+      "description": "Roll a stone orb through an ancient temple, activate floor switches, collect three relics, and reach the exit while avoiding spikes and crumbling tiles.",
+      "entry": "games/tumble-temple/index.html",
+      "thumbnail": "🪨",
+      "status": "playable",
+      "controls": "Arrow keys/WASD roll; Space activates nearby switch; R restarts"
+    },
+    {
+      "id": "aurora-alchemist",
+      "title": "Aurora Alchemist",
+      "genre": "Color Matching / Puzzle Arcade",
+      "description": "Catch falling colored sparks and combine matching pairs to craft aurora crystals; keep the cauldron stable and hit the target before the spark storm fills the screen.",
+      "entry": "games/aurora-alchemist/index.html",
+      "thumbnail": "🌈",
+      "status": "playable",
+      "controls": "Left/right or A/D move catcher; Space cycles color; R restarts"
+    },
+    {
+      "id": "windmill-wardens",
+      "title": "Windmill Wardens",
+      "genre": "Tower Defense / Strategy",
+      "description": "Protect a village from drifting storm sprites by placing windmills on build pads, upgrading their gust range, and surviving successive waves with a limited supply of gears.",
+      "entry": "games/windmill-wardens/index.html",
+      "thumbnail": "🌬️",
+      "status": "playable",
+      "controls": "Click/tap pads to build or upgrade; R restarts"
     }
   ]
 }

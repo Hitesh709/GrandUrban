@@ -1,0 +1,37 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const manifestPath = "game-library.json";
+const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+if (!Array.isArray(manifest.games) || manifest.games.length === 0) {
+  throw new Error("Manifest must contain a non-empty games array");
+}
+const ids = new Set();
+const entries = new Set();
+const playable = manifest.games.filter((game) => game.status === "playable");
+for (const game of manifest.games) {
+  if (!game.id || !game.title || !game.entry || !game.status) {
+    throw new Error("Game entry missing id/title/entry/status: " + JSON.stringify(game));
+  }
+  if (ids.has(game.id)) throw new Error("Duplicate game id: " + game.id);
+  ids.add(game.id);
+  if (entries.has(game.entry)) throw new Error("Duplicate game entry path: " + game.entry);
+  entries.add(game.entry);
+  if (game.status === "playable") {
+    const resolved = path.resolve(game.entry);
+    if (!resolved.startsWith(path.resolve(".") + path.sep) || !fs.existsSync(resolved)) {
+      throw new Error("Playable game entry missing or outside repository: " + game.entry);
+    }
+    if (!fs.statSync(resolved).isFile()) throw new Error("Game entry is not a file: " + game.entry);
+  }
+}
+if (manifest.hostedCount !== playable.length) {
+  throw new Error(`hostedCount ${manifest.hostedCount} does not match playable entries ${playable.length}`);
+}
+if (manifest.uniquePlayableGames !== playable.length) {
+  throw new Error(`uniquePlayableGames ${manifest.uniquePlayableGames} does not match playable entries ${playable.length}`);
+}
+if (!fs.existsSync("index.html") || !fs.existsSync("play.html") || !fs.existsSync("engine.js")) {
+  throw new Error("Portal launcher, player, or shared engine missing");
+}
+console.log(`GrandUrban validation passed: ${ids.size} unique manifest IDs, ${playable.length} playable games, all entry files exist.`);

@@ -37,7 +37,7 @@ for (const game of playable) {
   const scripts = [...source.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
   if (scripts.length === 0) throw new Error("Playable game has no inline script: " + game.entry);
   for (let i = 0; i < scripts.length; i++) {
-    const inline = scripts[i][1].replace(/(^|[;{}])\\s*(onkeydown|onkeyup|onload|onresize|onblur|onfocus)\\s*=/g, "$1globalThis.$2=");
+    const inline = scripts[i][1].replace(/(^|[;{}])\s*(onkeydown|onkeyup|onload|onresize|onblur|onfocus)\s*=/g, "$1globalThis.$2=");
     try { new Function(inline); }
     catch (error) { throw new Error("JavaScript syntax error in " + game.entry + " inline script " + (i + 1) + ": " + error.message); }
   }

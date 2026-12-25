@@ -442,3 +442,28 @@ CI/browser verification pending; source updates committed but not yet labeled CI
 4. Then handle duplicated platformer identities, progression/high-score polish, and shared visual/audio/accessibility improvements.
 
 **Phase 1 result:** baseline audit and triage documented; audit is complete as a source-level planning phase, but runtime QA and release certification are explicitly not complete.
+
+
+## Phase 2 — First gameplay remediation batch (five priority games, Dec 25, 2026)
+
+### Implemented source changes
+| Game | Phase 1 issue | Phase 2 code change |
+|---|---|---|
+| Bouncer 3000 | Decorative bricks with no collision/destruction or brick-clear objective. | Added destructible colored brick collision, score rewards, brick-clear level advancement and increased ball speed. |
+| Bubble Burst | Individual click scoring, no matching cluster gameplay; action button bypassed aim. | Added connected same-color cluster detection, multi-bubble combo scoring, and removed score-bypass action in favor of player aiming guidance. |
+| Bass Bounce | Fixed button progression without a real beat window; lives tied to combo count. | Added animated beat pulse, timing-based successful landings, misses costing lives, combo reset and score-based level progression. |
+| Beat Drop | Pulse tapping without a finite round or miss limit. | Added finite pulse challenge, eight-miss fail state, round-end result and best-score persistence. |
+| Block Shift | Independent tile toggles made a simple pattern copy with no challenge limit. | Added guaranteed reachable target by scrambling a target board, 24-move limit and move-efficiency solve bonus. |
+
+### Commits
+- Bouncer 3000: `da993cdf`
+- Bubble Burst cluster burst: `b8975eb`; action scoring bypass removal: `1d0146c`
+- Bass Bounce: `c6ab8dd`
+- Beat Drop: `ef94bac`
+- Block Shift: `6f85620`
+
+### Validation boundary
+Changes are committed to `main`. Static CI is the next gate; these mechanics have not yet been browser-playtested for balance, input behavior, or visual correctness. The five games are improved at source level, not certified as 8+/10 or production-ready.
+
+### Phase 2 ongoing priorities
+Continue the same pattern across remaining low-rated games: replace score-only loops with the promised core mechanic, make levels/objectives and failure/victory states explicit, fix lifecycle/input defects, then run CI and browser/mobile QA. Track each game separately and avoid treating a commit as proof of quality.

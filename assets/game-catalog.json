@@ -243,41 +243,41 @@
     "id": 31,
     "title": "Mind Maze",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/mind-maze.html",
+    "description": "Solve a rotating tile maze by finding the path from start to exit."
   },
   {
     "id": 32,
     "title": "Color Circuit",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Use timing and strategy to clear levels and unlock new stages."
+    "status": "Playable",
+    "url": "/games/color-circuit.html",
+    "description": "Connect matching color nodes through a grid without crossing paths."
   },
   {
     "id": 33,
     "title": "Block Shift",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Dodge hazards, collect rewards, and beat your personal best."
+    "status": "Playable",
+    "url": "/games/block-shift.html",
+    "description": "Slide numbered blocks into place and clear rows in a fast puzzle challenge."
   },
   {
     "id": 34,
     "title": "Mirror Match",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Master the controls, survive each round, and climb the leaderboard."
+    "status": "Playable",
+    "url": "/games/mirror-match.html",
+    "description": "Flip tiles and match pairs before the move counter runs out."
   },
   {
     "id": 35,
     "title": "Number Nexus",
     "category": "Puzzle",
-    "status": "Coming soon",
-    "url": "",
-    "description": "Explore a vibrant arcade world packed with quick challenges."
+    "status": "Playable",
+    "url": "/games/number-nexus.html",
+    "description": "Merge equal number tiles to reach the target score with strategic moves."
   },
   {
     "id": 36,

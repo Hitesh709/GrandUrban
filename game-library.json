@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "libraryName": "GrandUrban Hosted Games",
+  "goal": 1000,
+  "hostedCount": 1,
+  "games": [
+    {
+      "id": "neon-rush",
+      "title": "Neon Rush",
+      "genre": "Racing",
+      "description": "Original GrandUrban arcade highway racer.",
+      "entry": "neon-rush.html",
+      "thumbnail": "🏎️",
+      "status": "playable",
+      "controls": "Keyboard arrows/A-D and Space boost; touch controls on mobile",
+      "tags": [
+        "racing",
+        "arcade",
+        "original"
+      ]
+    }
+  ]
+}

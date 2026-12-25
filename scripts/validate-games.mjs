@@ -107,10 +107,10 @@ if (!retroBlaster.includes("Deep-space arcade scene") || !retroBlaster.includes(
 }
 
 const tankArena = fs.readFileSync("tank-arena.html", "utf8");
-if (!tankArena.includes("Neon-lit tank chassis") || !tankArena.includes("ARENA CLEARED!") || !tankArena.includes("GrandUrbanEngine.gameOver({score,won:true,reason:'arena-cleared'})")) {
+if (!tankArena.includes("g.shadowBlur=player?18:10") || !tankArena.includes("ARENA CLEARED!") || !tankArena.includes("GrandUrbanEngine.gameOver({score,won:true,reason:'arena-cleared'})")) {
   throw new Error("Tank Arena visual/completion feedback missing");
 }
 const spaceDefender = fs.readFileSync("space-defender.html", "utf8");
-if (!spaceDefender.includes("Animated starfield") || !spaceDefender.includes("Glowing alien ship silhouettes") || !spaceDefender.includes("GALAXY SAVED!") || !spaceDefender.includes("GrandUrbanEngine.gameOver({score,won:true,reason:'wave-cleared'})")) {
+if (!spaceDefender.includes("g.createLinearGradient") || !spaceDefender.includes("g.moveTo(-14,-7)") || !spaceDefender.includes("GALAXY SAVED!") || !spaceDefender.includes("GrandUrbanEngine.gameOver({score,won:true,reason:'wave-cleared'})")) {
   throw new Error("Space Defender visual/completion feedback missing");
 }

@@ -477,3 +477,7 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 
 ### Phase 2 follow-up — Baseball Blast
 - **Baseball Blast** (`523b21f69a30d02e54d0a739038008f357b77af4`): removed random hit/run outcome selection; hit quality and runs now map deterministically to swing timing. Updated the game explanation. Three-out inning and persistent best-score behavior remain. Browser playtest pending.
+
+
+### Phase 2 follow-up — Color Clash
+- **Color Clash** (`99f82edc8677a688c7a7f41c1d2e8999805bbce0`): strengthened the 30-second reaction loop with a capped streak bonus and a 2-second wrong-answer penalty; resets streak on mistakes, finalizes best score on either timeout route, and clarifies gameplay rules. Browser playtest pending.

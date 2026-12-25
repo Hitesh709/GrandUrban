@@ -6,6 +6,8 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
+import { spawnSync } from 'node:child_process';
 
 const root = process.cwd();
 const gamesDir = path.join(root, 'games');
@@ -24,6 +26,8 @@ if (!files.length) {
 }
 
 let scripts = 0;
+let inlineScriptsChecked = 0;
+const syntaxTempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'grandurban-js-'));
 for (const name of files) {
   const file = path.join(gamesDir, name);
   const html = fs.readFileSync(file, 'utf8');
@@ -67,7 +71,7 @@ else {
   }
 }
 
-console.log(`GrandUrban QA: ${files.length} game pages inspected; ${scripts} contain scripts; ${warnings.length} warning(s); ${errors.length} error(s).`);
+fs.rmSync(syntaxTempDir, { recursive: true, force: true });\nconsole.log(`GrandUrban QA: ${files.length} game pages inspected; ${scripts} contain scripts; ${inlineScriptsChecked} inline scripts syntax-checked; ${warnings.length} warning(s); ${errors.length} error(s).`);
 for (const warning of warnings) console.warn('WARN:', warning);
 for (const error of errors) console.error('ERROR:', error);
 if (errors.length) process.exit(1);

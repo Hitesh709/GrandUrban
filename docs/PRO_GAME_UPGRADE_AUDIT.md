@@ -275,3 +275,18 @@ Validation status: source edits committed; CI and browser playtests still needed
 Commits: Mystic Forest `c5512e0`; Neon Drift `a5e0e23`; Ninja Neon `eaff059`; Nitro Rush `82ac718`; Number Nexus `544777d`.
 
 Validation: targeted source changes committed to main. CI and browser playtests are still required; test Mystic Forest score/goal progression, Neon Drift and Nitro Rush touch release on mobile, Ninja Neon restart loop and collision behavior, and Number Nexus target/hint clarity on narrow screens. These source fixes are not a production-ready certification.
+
+
+## Batch 61–65 source review and gameplay improvements
+
+| Game | Finding | Change |
+|---|---|---|
+| One More Turn | Endless turn-score loop had no saved personal record. | Added Best HUD and persistent local best score. |
+| Orbital Outpost | Hull could become negative and victory had no saved wave record. | Clamped hull to zero and stored best defended-wave record on victory. |
+| Paddle Panic | Action button awarded score while canvas was only decorative; no paddle/ball survival loop existed. | Added paddle, bouncing ball, life loss/relaunch, arrow-key movement and pointer-follow control; score remains action/level-based, so block-breaking mechanics are not yet implemented. |
+| Paper Plane | Endless action-score loop had no saved personal record. | Added Best HUD and persistent local best score. |
+| Penalty Pro | Attempts accumulated indefinitely without a defined match finish. | Added 10-attempt limit, final score message and terminal input lock until restart. |
+
+Commits: One More Turn `5eb7724`; Orbital Outpost `58efe64`; Paddle Panic `b7dd093`; Paper Plane `89e095b`; Penalty Pro `4788259`.
+
+Validation: Source edits committed on main. CI and browser playtesting remain pending. Paddle Panic still needs real block collision/clearing and fair scoring; verify ball/paddle collision, touch input, lives/restart and Penalty Pro round behavior. No release-ready certification.

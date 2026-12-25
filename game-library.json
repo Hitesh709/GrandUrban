@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 17,
-  "uniquePlayableGames": 17,
-  "notice": "17 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 18,
+  "uniquePlayableGames": 18,
+  "notice": "18 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -175,6 +175,16 @@
       "thumbnail": "⚡",
       "status": "playable",
       "controls": "Space/Enter or tap the arena on beat; R restarts"
+    },
+    {
+      "id": "frostline",
+      "title": "Frostline",
+      "genre": "Ice Survival / Route Puzzle",
+      "description": "Cross a cracking frozen lake to reach a rescue beacon before body heat runs out; route around thin ice, collect a warmth flare, and manage the approaching whiteout.",
+      "entry": "games/frostline/index.html",
+      "thumbnail": "❄️",
+      "status": "playable",
+      "controls": "Arrow keys/WASD or tap adjacent tiles to move; R restarts"
     }
   ]
 }

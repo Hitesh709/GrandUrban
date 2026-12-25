@@ -518,3 +518,12 @@ Continue the same pattern across remaining low-rated games: replace score-only l
 - **Deep Sea Dive** (`41272b259747386fca2a46095959580ed8fe7eb3`): save and display best score across runs.
 - **Desert Dash** (`91e740b554460160bcd45490125b2b5c980a5fcd`): restore the start button and overlay content after game-over so the restart overlay remains usable.
 - Static CI and browser/mobile playtesting pending for this batch.
+
+
+### Phase 2 — Next five-game batch
+- **Dragon Flight** (`8d7e73e6272f2963de1628302974c85695044a5f`): save best score locally at run end (hazard/energy failure paths).
+- **Drum Dash** (`14639903435454015f5081e97a256574a64d2eb7`): end after eight completed patterns with final score/combo, and reset completion state for a fresh replay.
+- **Echo Keys** (`16abee1b16d06b643d5c72396da016648874b2c9`): clear any prior melody playback interval before starting another sequence, preventing overlapping playback timers.
+- **Final Orbit** (`9af3511d0437414aca1944e8d3f9fa9040e9b926`): draw a clear Game Over/restart overlay when lives run out.
+- **Flipper Frenzy** (`9e33f974dfbf482d53806ecfb0fce2419e6fb8c7`): action button alternates launch bias to steer the ball left/right rather than applying identical launches.
+- Static CI and browser/mobile playtesting pending for this batch.

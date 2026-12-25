@@ -405,3 +405,40 @@ CI/browser verification pending for this batch; source updates committed but not
 - Word Wizard (`9deb6b8`): timer now clears on restart; best timed-round score persists.
 
 CI/browser verification pending; source updates committed but not yet labeled CI-passed or browser-tested.
+
+
+## Phase 1 — 105-game baseline audit and upgrade triage (Dec 25, 2026)
+
+### Scope and audit status
+- Live repository checked: `Hitesh709/GrandUrban`, branch `main`; the `games/` directory contains 105 HTML games.
+- Existing batch notes above were consolidated as the Phase 1 baseline: source-level gameplay loop, missing/weak mechanics, known defects, previous targeted fixes, and validation limitations.
+- This is a **source audit / triage**, not 105 completed browser playtests. Do not represent the roster as fully runtime-tested or release-certified.
+- The ten-category weighted rubric remains the scoring standard. Scores should be assigned or upgraded only when the evidence supports them; source changes and CI success do not prove game fun, balance, accessibility, or mobile behavior.
+
+### Cross-game risk categories
+| Priority | Risk pattern | Examples / evidence already recorded | Phase 2 treatment |
+|---|---|---|---|
+| P0 | Build/runtime syntax or loop stability defect | CI has caught syntax defects in Paddle Panic and Shadow Strike; restart/RAF issues are noted across multiple games. | Fix confirmed failures first; verify the newest commit's CI, then test start/restart/game-over cycles. |
+| P1 | Game title/description promises a mechanic that is absent or only decorative | Bouncer 3000 bricks lacked collision/destruction; Bubble Burst lacked match/aim mechanics; multiple score-button loops; Snake Nova was later rebuilt as grid snake. | Replace fake scoring with the named core mechanic and objective; preserve accurate game copy. |
+| P1 | No clear objective, progression, or terminal state | Repeating platformers, survival loops, and score-only games lack finish/round/mission systems. | Add meaningful stage goals, finite rounds or survival escalation, win/loss feedback and restart. |
+| P1 | Weak game identity / mechanic duplication | Candy Canyon and Castle Quest share platformer structure; Cloud Climber was not a true vertical ascent. | Add genuinely distinct level design and signature mechanics, not theme-only reskins. |
+| P2 | Weak score/progression feedback | Best-score persistence, visible targets, combo HUD, finite shot/turn/round systems are inconsistently present. | Add best records, player-readable HUD, fair difficulty ramp and replay incentive. |
+| P2 | Input and lifecycle edge cases | Pointer cancel/release, blur pause, timer cancellation, restart loop duplication recur in source notes. | Standardize safe input cleanup, pause/resume, restart and lifecycle handling. |
+| P3 | Presentation/audio/accessibility polish | Shared `/assets/game-polish.js` exists; game-specific sound, instruction, contrast, and keyboard/touch QA still need evidence. | Polish after the core loop is correct; audit shared asset integration and ensure no cosmetic layer masks missing gameplay. |
+
+### Phase 1 exit criteria
+- [x] Live roster count confirmed: 105 HTML games.
+- [x] Existing source findings and previous fixes captured in this audit document.
+- [x] Main recurring defect/mechanics patterns grouped by severity and remediation path.
+- [x] Upgrade rubric and honest validation boundary documented.
+- [ ] Browser playtest matrix completed for all 105 games (still open).
+- [ ] Mobile/touch, keyboard/accessibility, scoring balance, performance and audio validation (still open).
+- [ ] Current CI failures resolved and latest commits rechecked (still open; latest observed run #361 failed).
+
+### Phase 2 recommended order
+1. Resolve latest CI failure(s) and syntax/runtime blockers before adding more features.
+2. Prioritize the weakest/fake-mechanic games: Bouncer 3000, Bubble Burst, Bass Bounce, Beat Drop, Block Shift, Bowling Boss, and any remaining score-only/decorative loops identified during source review.
+3. Upgrade each game with its advertised genre mechanic, clear objective, loss/win state, restart safety and visible feedback.
+4. Then handle duplicated platformer identities, progression/high-score polish, and shared visual/audio/accessibility improvements.
+
+**Phase 1 result:** baseline audit and triage documented; audit is complete as a source-level planning phase, but runtime QA and release certification are explicitly not complete.

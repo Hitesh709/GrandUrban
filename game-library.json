@@ -2,8 +2,8 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 25,
-  "uniquePlayableGames": 25,
+  "hostedCount": 26,
+  "uniquePlayableGames": 26,
   "notice": "25 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
@@ -255,6 +255,16 @@
       "thumbnail": "🏮",
       "status": "playable",
       "controls": "Arrow keys/WASD or tap to move; R restarts"
+    },
+    {
+      "id": "comet-courier",
+      "title": "Comet Courier",
+      "genre": "Arcade / Space",
+      "description": "Pilot a courier ship through a starfield, collect glowing parcels and dodge comet debris to complete deliveries.",
+      "entry": "games/comet-courier/index.html",
+      "thumbnail": "☄️",
+      "status": "playable",
+      "controls": "Arrow keys or WASD to steer; collect 15 parcels and avoid rocks."
     }
   ]
 }

@@ -90,3 +90,8 @@ if (!neonRush.includes("Dramatic boost trails") || !neonRush.includes("Animated 
 if (!neonRush.includes("Premium neon city backdrop") || !neonRush.includes("Reflective asphalt") || !neonRush.includes("Parallax skyline") || !neonRush.includes("createRadialGradient")) {
   throw new Error("Neon Rush premium cityscape graphics missing");
 }
+
+const bikeRush = fs.readFileSync("bike-rush.html", "utf8");
+if (!bikeRush.includes("Animated dusk gradient") || !bikeRush.includes("Detailed glowing bike silhouette") || !bikeRush.includes("Neon city visuals")) {
+  throw new Error("Bike Rush visual upgrade hooks missing");
+}

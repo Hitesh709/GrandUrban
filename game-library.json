@@ -2,9 +2,9 @@
   "schemaVersion": 3,
   "libraryName": "GrandUrban Original Hosted Games",
   "goal": 1000,
-  "hostedCount": 23,
-  "uniquePlayableGames": 23,
-  "notice": "23 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
+  "hostedCount": 24,
+  "uniquePlayableGames": 24,
+  "notice": "24 distinct first-party games are registered as playable. Count only unique games with dedicated hosted builds; no repeated levels or reskins count toward the 1000-game goal.",
   "games": [
     {
       "id": "neon-rush",
@@ -235,6 +235,16 @@
       "thumbnail": "🪝",
       "status": "playable",
       "controls": "Left/right or A/D to swing; Space or tap to release/catch; R restarts"
+    },
+    {
+      "id": "cloudcatcher",
+      "title": "Cloudcatcher",
+      "genre": "Wind-Surfing Arcade / Collection",
+      "description": "Ride changing wind currents through a sky arena, collect glowing sky-orbs, and dodge drifting storm clouds to reach the 20-orb goal.",
+      "entry": "games/cloudcatcher/index.html",
+      "thumbnail": "☁️",
+      "status": "playable",
+      "controls": "Arrow keys/A-D steer; Space/Up/W flap; touch drag/tap; R restarts"
     }
   ]
 }

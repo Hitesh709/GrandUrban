@@ -118,7 +118,13 @@ for (const file of gameFiles) {
   test(`game document has title, viewport, and no broken local asset references: ${file}`, async ({ page }) => {
     const badAssets = [];
     page.on('requestfailed', req => {
-      if (req.url().includes('/assets/') || req.url().includes('/games/')) badAssets.push(req.url());
+      if (req.url().includes('/assets/') || req.url().includes('/games/')) badAssets.push(`request failed: ${req.url()}`);
+    });
+    page.on('response', response => {
+      const url = response.url();
+      if ((url.includes('/assets/') || url.includes('/games/')) && response.status() >= 400) {
+        badAssets.push(`HTTP ${response.status()}: ${url}`);
+      }
     });
     const response = await page.goto(`http://127.0.0.1:4173/games/${file}`);
     expect(response.status()).toBeLessThan(400);

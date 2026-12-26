@@ -126,9 +126,10 @@ for (const path of games) {
       viewportHeight: window.innerHeight,
       documentHeight: document.documentElement.scrollHeight,
       canvasCount: document.querySelectorAll('canvas').length,
+      interactiveCount: document.querySelectorAll('button, [role="button"], input').length,
     }));
     expect(metrics.viewportWidth).toBeGreaterThan(0);
     expect(metrics.documentWidth, `horizontal overflow on ${path}`).toBeLessThanOrEqual(metrics.viewportWidth + 2);
-    expect(metrics.canvasCount + document.querySelectorAll('button, [role="button"], input').length).toBeGreaterThan(0);
+    expect(metrics.canvasCount + metrics.interactiveCount).toBeGreaterThan(0);
   });
 }

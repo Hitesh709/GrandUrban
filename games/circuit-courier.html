@@ -6,7 +6,7 @@
 <script>
 (()=>{const c=document.getElementById('game'),ctx=c.getContext('2d'),scoreEl=document.getElementById('score'),bestEl=document.getElementById('best'),levelEl=document.getElementById('level'),overlay=document.getElementById('overlay');let player,items,score,best,frame,running,paused,keys={},deliveries=0,laneW=100;
 try{best=Number(localStorage.getItem('circuitCourierBest'))||0}catch{best=0}bestEl.textContent=best;
-function reset(){player={lane:2,y:390};items=[];score=0;deliveries=0;frame=0;running=true;paused=false;overlay.style.display='none';hud()}
+player={lane:2,y:390};items=[];score=0;frame=0;running=false;paused=false;function reset(){player={lane:2,y:390};items=[];score=0;deliveries=0;frame=0;running=true;paused=false;overlay.style.display='none';hud()}
 function hud(){scoreEl.textContent=score;levelEl.textContent=1+Math.floor(score/100)}
 function move(d){if(running&&!paused)player.lane=Math.max(0,Math.min(5,player.lane+d))}
 function end(){running=false;paused=false;best=Math.max(best,score);try{localStorage.setItem('circuitCourierBest',best)}catch{}bestEl.textContent=best;overlay.style.display='grid';overlay.innerHTML='<h2>Delivery ended</h2><p>Score: '+score+' · Best: '+best+'</p><button id="again">Run it back</button>';document.getElementById('again').onclick=reset}

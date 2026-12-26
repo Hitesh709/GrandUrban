@@ -109,7 +109,8 @@ const gameFiles = [
 ];
 
 test('all 105 game routes are unique and exist in repository', async ({ request }) => {
-  const response = await request.get('/');
+  expect(new Set(gameFiles).size).toBe(105);
+  const response = await request.get('http://127.0.0.1:4173/');
   expect(response.ok()).toBeTruthy();
 });
 
@@ -121,7 +122,8 @@ for (const file of gameFiles) {
     });
     const response = await page.goto(`http://127.0.0.1:4173/games/${file}`);
     expect(response.status()).toBeLessThan(400);
-    await expect(page.locator('title')).not.toHaveText('');
+    const title = await page.title();
+    expect(title.trim(), `missing document title: ${file}`).not.toBe('');
     await expect(page.locator('meta[name="viewport"]')).toHaveCount(1);
     await expect(page.locator('body')).toBeVisible();
     expect(badAssets, `failed local assets: ${file}`).toEqual([]);

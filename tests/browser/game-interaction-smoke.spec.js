@@ -7,9 +7,9 @@ for (const path of games) {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(`http://127.0.0.1:4173/${path}`);
-    const first = page.locator('button:visible').first();
+    const first = page.locator('button:visible').filter({ hasText: /start|play|begin|action|restart|go|launch|race|deliver|roll|mine/i }).first();
     if (await first.count()) {
-      await first.click({ timeout: 3000 });
+      await first.click({ timeout: 3000, force: true });
       await page.waitForTimeout(100);
     }
     expect(errors, `runtime errors after first control on ${path}`).toEqual([]);

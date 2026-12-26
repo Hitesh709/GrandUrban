@@ -27,6 +27,8 @@ jobs:
         run: npx playwright test tests/browser/gameplay-responsive-smoke.spec.js --reporter=list
       - name: Run load and viewport performance budgets for all 105 games
         run: npx playwright test tests/browser/game-load-performance.spec.js --reporter=list
+      - name: Run game document and asset integrity checks
+        run: npx playwright test tests/browser/game-asset-integrity.spec.js --reporter=list
       - name: Run Idle Planet gameplay regression
         run: npx playwright test tests/browser/idle-planet-gameplay.spec.js --reporter=list
       - name: Upload Playwright report

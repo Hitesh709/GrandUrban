@@ -1,0 +1,47 @@
+name: GrandUrban Staging Load Test
+on:
+  workflow_dispatch:
+    inputs:
+      staging_url:
+        description: "HTTPS URL for an isolated staging deployment (never production)"
+        required: true
+        type: string
+      confirm_staging:
+        description: "Confirm the target is owned staging and approved for synthetic load"
+        required: true
+        type: choice
+        options: ["NO", "YES"]
+        default: "NO"
+jobs:
+  guarded-staging-load:
+    if: inputs.confirm_staging == 'YES'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate staging target
+        env:
+          TARGET: ${{ inputs.staging_url }}
+        run: |
+          node -e "const u=new URL(process.env.TARGET); if(u.protocol!=='https:' || !u.hostname || u.username || u.password) process.exit(1); console.log('HTTPS staging URL accepted:',u.origin)"
+      - name: Install k6
+        run: |
+          sudo gpg -k
+          sudo apt-get update
+          sudo apt-get install -y ca-certificates gnupg
+          curl -fsSL https://dl.k6.io/key.gpg | sudo gpg --dearmor -o /usr/share/keyrings/k6-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/k6-archive-keyring.gpg] https://dl.k6.io/deb stable main" | sudo tee /etc/apt/sources.list.d/k6.list
+          sudo apt-get update
+          sudo apt-get install -y k6
+      - name: Run capped staging route smoke load (max 50 VUs)
+        env:
+          STAGING_BASE_URL: ${{ inputs.staging_url }}
+          CONFIRM_STAGING_LOAD: YES
+        run: k6 run --summary-export=load-tests/k6-summary.json load-tests/k6/staging-smoke.js
+      - name: Upload load test summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: grandurban-staging-k6-summary
+          path: load-tests/k6-summary.json
+          if-no-files-found: ignore

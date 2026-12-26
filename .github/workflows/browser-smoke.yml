@@ -7,7 +7,7 @@ on:
 jobs:
   launch-smoke-105:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,6 +23,12 @@ jobs:
         run: npx playwright test tests/browser/game-launch.spec.js --reporter=list
       - name: Run first-control interaction smoke for all 105 games
         run: npx playwright test tests/browser/game-interaction-smoke.spec.js --reporter=list
+      - name: Run responsive gameplay smoke for all 105 games
+        run: npx playwright test tests/browser/gameplay-responsive-smoke.spec.js --reporter=list
+      - name: Run load and viewport performance budgets for all 105 games
+        run: npx playwright test tests/browser/game-load-performance.spec.js --reporter=list
+      - name: Run Idle Planet gameplay regression
+        run: npx playwright test tests/browser/idle-planet-gameplay.spec.js --reporter=list
       - name: Upload Playwright report
         if: always()
         uses: actions/upload-artifact@v4

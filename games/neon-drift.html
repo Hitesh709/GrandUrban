@@ -13,7 +13,7 @@
 <div class="controls"><button id="left">◀ Steer</button><button id="right">Steer ▶</button><button id="pause">Pause</button><button id="restart">Restart</button></div><p class="help">Collect cyan orbs for bonus points · Avoid pink barriers · P pauses · R restarts</p></main>
 <script>
 (()=>{const c=document.querySelector('#game'),x=c.getContext('2d'),ov=document.querySelector('#overlay');let car,obstacles,score,best=0,frame,live=false,paused=false,move=0;try{best=+localStorage.getItem('neonDriftBest')||0}catch{}document.querySelector('#best').textContent=best;
-function start(){car={x:360};obstacles=[];score=0;frame=0;live=true;paused=false;ov.style.display='none';hud()}
+car={x:360};obstacles=[];score=0;frame=0;live=false;paused=false;function start(){car={x:360};obstacles=[];score=0;frame=0;live=true;paused=false;ov.style.display='none';hud()}
 function hud(){document.querySelector('#score').textContent=score;document.querySelector('#speed').textContent=(1+score/250|0)+'x'}
 function spawn(){let orb=Math.random()<.22;obstacles.push({x:orb?80+Math.random()*560:100+Math.random()*520,y:-50,w:orb?22:70,h:orb?22:24,orb})}
 function finish(){live=false;best=Math.max(best,score);try{localStorage.setItem('neonDriftBest',best)}catch{}document.querySelector('#best').textContent=best;ov.style.display='grid';ov.innerHTML='<h2>Run complete</h2><p>Score '+score+' · Best '+best+'</p><button id="again">Race again</button>';document.querySelector('#again').onclick=start}

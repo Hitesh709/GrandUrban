@@ -1,6 +1,6 @@
 (()=>{ "use strict";
-const panel=document.querySelector(".panel"), game=document.querySelector("#game");
-if(!panel||!game||!window.WebGLRenderingContext)return;
+const panel=document.querySelector(".panel"), game=document.querySelector("#game, #c");
+if(!panel||!game||!window.WebGLRenderingContext||document.querySelector("[data-racing-3d]"))return;\ngame.dataset.racing3d="enabled";
 const layer=document.createElement("canvas");layer.setAttribute("aria-hidden","true");
 layer.style.cssText="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.38;border-radius:16px";
 panel.appendChild(layer);
